@@ -162,3 +162,8 @@ A great deal of appreciation goes out to these individuals who have helped to cr
 <!-- prettier-ignore-end -->
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
+
+
+## Porvoo test branch
+
+This branch contains the Porvoo-specific test configuration.
