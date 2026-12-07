@@ -86,27 +86,6 @@ export const permanentOverlay = persistentAtom<FeatureCollection | null>(
 export const mapGeoJSON = atom<FeatureCollection<
     Polygon | MultiPolygon
 > | null>(null);
-const PORVOO_GAME_AREA: FeatureCollection<Polygon> = {
-    type: "FeatureCollection",
-    features: [{
-        type: "Feature",
-        properties: { name: "Spelområde – Porvoo/Borgå" },
-        geometry: {
-            type: "Polygon",
-            coordinates: [[
-                [25.6201887, 60.3524726],
-                [25.5896469, 60.3731615],
-                [25.6052002, 60.3917527],
-                [25.6349120, 60.4144780],
-                [25.7040782, 60.4165235],
-                [25.7095340, 60.4018763],
-                [25.7175376, 60.3691453],
-                [25.6201887, 60.3524726]
-            ]]
-        }
-    }]
-};
-
 export const polyGeoJSON = persistentAtom<FeatureCollection<
     Polygon | MultiPolygon
 > | null>("polyGeoJSON", PORVOO_GAME_AREA, {
@@ -213,7 +192,7 @@ export const animateMapMovements = persistentAtom<boolean>(
         decode: JSON.parse,
     },
 );
-export const hidingRadius = persistentAtom<number>("hidingRadius", 0.5, {
+export const hidingRadius = persistentAtom<number>("hidingRadius", 400, {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
