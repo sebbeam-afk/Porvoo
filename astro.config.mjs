@@ -19,8 +19,8 @@ export default defineConfig({
         }),
         AstroPWA({
             manifest: {
-                name: "Jet Lag Hide and Seek Map Generator",
-                short_name: "Map Generator",
+                name: "Porvoo Hide and Seek",
+                short_name: "Porvoo H&S",
                 description:
                     "Automatically generate maps for Jet Lag The Game: Hide and Seek with ease! Simply name the questions and watch the map eliminate hundreds of possibilities in seconds.",
                 icons: [
@@ -47,6 +47,6 @@ export default defineConfig({
     devToolbar: {
         enabled: false,
     },
-    site: "https://taibeled.github.io",
-    base: "JetLagHideAndSeek",
+    site: "https://sebbeam-afk.github.io",
+    base: "/Porvoo",
 });
