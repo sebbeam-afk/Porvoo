@@ -177,7 +177,7 @@ export const ZoneSidebar = () => {
 
         const initializeHidingZones = async () => {
             isLoading.set(true);
-
+            try {
             const needsDefault = !useCustomStations || includeDefaultStations;
             if (needsDefault && $displayHidingZonesOptions.length === 0) {
                 toast.error("At least one place type must be selected");
@@ -262,27 +262,45 @@ export const ZoneSidebar = () => {
                 );
             }
 
+            // questionFinishedMapData stores the excluded area (the world mask).
+            // Invert it to recover the currently playable area, then clip every
+            // station circle to that area so no hiding zone extends outside it.
             const unionized = safeUnion(
                 turf.simplify($questionFinishedMapData, {
                     tolerance: 0.001,
                 }),
             );
+            const playableArea = holedMask(unionized);
+            if (!playableArea) {
+                throw new Error("Could not determine the playable game area");
+            }
 
-            let circles = places
-                .map((place) => {
-                    const radius = $hidingRadius;
-                    const center = turf.getCoord(place);
-                    const circle = turf.circle(center, radius, {
-                        steps: 32,
-                        units: $hidingRadiusUnits,
-                        properties: place,
-                    });
+            let circles = places.flatMap((place) => {
+                const center = turf.getCoord(place);
+                const centerPoint = turf.point(center);
 
-                    return circle;
-                })
-                .filter((circle) => {
-                    return !turf.booleanWithin(circle, unionized);
+                // A station is eligible only when its center is inside the
+                // current playable area (including all question eliminations).
+                if (!turf.booleanPointInPolygon(centerPoint, playableArea)) {
+                    return [];
+                }
+
+                const circle = turf.circle(center, $hidingRadius, {
+                    steps: 32,
+                    units: $hidingRadiusUnits,
+                    properties: place,
                 });
+                const clipped = turf.intersect(
+                    turf.featureCollection([circle, playableArea]),
+                );
+
+                if (!clipped) return [];
+
+                // Keep the original station metadata expected by the rest of
+                // ZoneSidebar (id/name are read from circle.properties.properties).
+                clipped.properties = circle.properties;
+                return [clipped as StationCircle];
+            });
 
             for (const question of questions.get()) {
                 if (planningModeEnabled.get() && question.data.drag) {
@@ -433,7 +451,10 @@ export const ZoneSidebar = () => {
             }
 
             setStations(circles);
-            isLoading.set(false);
+            } finally {
+                // Always unlock the sidebar, including early returns and errors.
+                isLoading.set(false);
+            }
         };
 
         if ($displayHidingZones && $questionFinishedMapData) {
