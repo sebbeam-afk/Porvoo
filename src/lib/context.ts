@@ -1,4 +1,5 @@
 import { persistentAtom } from "@nanostores/persistent";
+import porvooConfig from "./porvoo-stations.json";
 import type { FeatureCollection, MultiPolygon, Polygon } from "geojson";
 import type { Map } from "leaflet";
 import { atom, computed, onSet } from "nanostores";
@@ -52,9 +53,30 @@ export const additionalMapGeoLocations = persistentAtom<
     encode: JSON.stringify,
     decode: JSON.parse,
 });
+const PORVOO_GAME_AREA: FeatureCollection<Polygon> = {
+    type: "FeatureCollection",
+    features: [{
+        type: "Feature",
+        properties: { name: "Spelområde – Porvoo/Borgå" },
+        geometry: {
+            type: "Polygon",
+            coordinates: [[
+                [25.6201887, 60.3524726],
+                [25.5896469, 60.3731615],
+                [25.6052002, 60.3917527],
+                [25.6349120, 60.4144780],
+                [25.7040782, 60.4165235],
+                [25.7095340, 60.4018763],
+                [25.7175376, 60.3691453],
+                [25.6201887, 60.3524726],
+            ]],
+        },
+    }],
+};
+
 export const permanentOverlay = persistentAtom<FeatureCollection | null>(
     "permanentOverlay",
-    null,
+    PORVOO_GAME_AREA,
     {
         encode: JSON.stringify,
         decode: JSON.parse,
@@ -123,7 +145,7 @@ export const hiderMode = persistentAtom<
 export const triggerLocalRefresh = atom<number>(0);
 export const displayHidingZones = persistentAtom<boolean>(
     "displayHidingZones",
-    false,
+    true,
     {
         encode: JSON.stringify,
         decode: JSON.parse,
@@ -131,7 +153,7 @@ export const displayHidingZones = persistentAtom<boolean>(
 );
 export const displayHidingZonesOptions = persistentAtom<string[]>(
     "displayHidingZonesOptions",
-    ["[railway=station]"],
+    [],
     {
         encode: JSON.stringify,
         decode: JSON.parse,
@@ -153,7 +175,7 @@ onSet(trainStations, ({ newValue }) => {
 
 export const useCustomStations = persistentAtom<boolean>(
     "useCustomStations",
-    false,
+    true,
     {
         encode: JSON.stringify,
         decode: JSON.parse,
@@ -161,7 +183,7 @@ export const useCustomStations = persistentAtom<boolean>(
 );
 export const customStations = persistentAtom<CustomStation[]>(
     "customStations",
-    [],
+    porvooConfig.customStations,
     {
         encode: JSON.stringify,
         decode: JSON.parse,
@@ -197,7 +219,7 @@ export const hidingRadius = persistentAtom<number>("hidingRadius", 0.5, {
 });
 export const hidingRadiusUnits = persistentAtom<Units>(
     "hidingRadiusUnits",
-    "miles",
+    "meters",
     {
         encode: JSON.stringify,
         decode: JSON.parse,
