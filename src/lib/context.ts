@@ -25,19 +25,19 @@ export const mapGeoLocation = persistentAtom<OpenStreetMap>(
         type: "Feature",
         properties: {
             osm_type: "R",
-            osm_id: 175905,
+            osm_id: 37197,
             osm_key: "place",
             osm_value: "city",
             type: "city",
-            name: "New York",
-            state: "New York",
-            country: "United States",
-            countrycode: "US",
-            extent: [40.91763, -74.258843, 40.476578, -73.700233],
+            name: "Porvoo",
+            state: "Uusimaa",
+            country: "Finland",
+            countrycode: "FI",
+            extent: [60.4165235, 25.5896469, 60.3524726, 25.7175376],
         },
         geometry: {
             type: "Point",
-            coordinates: [40.7127281, -74.0060152],
+            coordinates: [60.3930, 25.6650],
         },
     },
     {
@@ -64,9 +64,30 @@ export const permanentOverlay = persistentAtom<FeatureCollection | null>(
 export const mapGeoJSON = atom<FeatureCollection<
     Polygon | MultiPolygon
 > | null>(null);
+const PORVOO_GAME_AREA: FeatureCollection<Polygon> = {
+    type: "FeatureCollection",
+    features: [{
+        type: "Feature",
+        properties: { name: "Spelområde – Porvoo/Borgå" },
+        geometry: {
+            type: "Polygon",
+            coordinates: [[
+                [25.6201887, 60.3524726],
+                [25.5896469, 60.3731615],
+                [25.6052002, 60.3917527],
+                [25.6349120, 60.4144780],
+                [25.7040782, 60.4165235],
+                [25.7095340, 60.4018763],
+                [25.7175376, 60.3691453],
+                [25.6201887, 60.3524726]
+            ]]
+        }
+    }]
+};
+
 export const polyGeoJSON = persistentAtom<FeatureCollection<
     Polygon | MultiPolygon
-> | null>("polyGeoJSON", null, {
+> | null>("polyGeoJSON", PORVOO_GAME_AREA, {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
