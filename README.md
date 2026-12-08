@@ -1,5 +1,14 @@
 # Jet Lag The Game: Hide and Seek Map Generator
 
+## Helsinki project (branch: `helsingfors-a-zon-game-area`)
+
+This branch is configured for the Helsinki HSL zone A game area. It uses a curated GTFS station list containing 148 unique station locations (tram, metro and commuter rail), with Swedish/Finnish names where available. Each station receives a full 400 m radius; the play area is built as the union of those buffers and is not clipped to zone A.
+
+The station list is stored in `src/lib/helsinki-stations.deflate.b64` and loaded by `src/lib/helsinki.ts`. Runtime distance-based duplicate merging is disabled because the source list is already deduplicated by platform/interchange relationships. Helsinki browser storage keys use a separate `helsinki:` prefix.
+
+A branch-specific GitHub Actions workflow runs tests and a build. **Do not enable this branch as the repository's GitHub Pages deployment source** while Porvoo is still hosted from the same repository: GitHub Pages publishes one site per repository, so deploying this branch would replace the Porvoo site.
+
+
 A tool to trivially generate interactive maps for viewing hiding possibilities in Jet Lag The Game's Hide and Seek. So far, the following questions have been implemented (see https://github.com/taibeled/JetLagHideAndSeek/issues/9 for more):
 
 - Radius
