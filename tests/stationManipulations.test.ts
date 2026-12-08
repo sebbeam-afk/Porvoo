@@ -1,6 +1,4 @@
 import { describe, expect, it } from "vitest";
-import * as turf from "@turf/turf";
-
 import type { StationPlace } from "@/maps/api";
 import {
     checkIfStationsShareZones,
