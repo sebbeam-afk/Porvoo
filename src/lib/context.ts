@@ -24,7 +24,7 @@ export const mapGeoLocation = persistentAtom<OpenStreetMap>(
     {
         type: "Feature",
         properties: {
-            osm_type: "N",
+            osm_type: "R",
             osm_id: 0,
             osm_key: "place",
             osm_value: "city",
