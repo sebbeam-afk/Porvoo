@@ -154,18 +154,17 @@ export const Map = ({ className }: { className?: string }) => {
         if (polyGeoData) {
             mapGeoJSON.set(polyGeoData);
         } else if (!mapGeoData) {
-                await toast.promise(
-                    determineMapBoundaries()
-                        .then((x) => {
-                            mapGeoJSON.set(x);
-                            mapGeoData = x;
-                        })
-                        .catch((error) => console.log(error)),
-                    {
-                        error: "Error refreshing map data",
-                    },
-                );
-            }
+            await toast.promise(
+                determineMapBoundaries()
+                    .then((x) => {
+                        mapGeoJSON.set(x);
+                        mapGeoData = x;
+                    })
+                    .catch((error) => console.log(error)),
+                {
+                    error: "Error refreshing map data",
+                },
+            );
         }
 
         if ($hiderMode !== false) {
