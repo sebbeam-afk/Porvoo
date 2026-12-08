@@ -60,22 +60,40 @@ const PORVOO_GAME_AREA: FeatureCollection<Polygon> = {
         properties: { name: "Spelområde – Porvoo/Borgå" },
         geometry: {
             type: "Polygon",
+            // Expanded outward by 100 m in UTM zone 35N (EPSG:32635).
             coordinates: [[
-                [25.6201887, 60.3524726],
-                [25.5896469, 60.3731615],
-                [25.6052002, 60.3917527],
-                [25.6349120, 60.4144780],
-                [25.7040782, 60.4165235],
-                [25.7095340, 60.4018763],
-                [25.7175376, 60.3691453],
-                [25.6201887, 60.3524726],
+                [25.6207821, 60.3516243],
+                [25.6200244, 60.3515785],
+                [25.6192959, 60.3516913],
+                [25.6187258, 60.3519428],
+                [25.5881836, 60.3726314],
+                [25.5879096, 60.3729046],
+                [25.5878361, 60.3732074],
+                [25.5879716, 60.3735049],
+                [25.6035241, 60.3920963],
+                [25.6036766, 60.3922401],
+                [25.6333878, 60.4149658],
+                [25.6339968, 60.4152534],
+                [25.6348027, 60.4153742],
+                [25.7039708, 60.4174197],
+                [25.7046195, 60.4173805],
+                [25.7051981, 60.4172302],
+                [25.7056316, 60.4169883],
+                [25.7058637, 60.4166862],
+                [25.7113188, 60.4020389],
+                [25.7113356, 60.4019842],
+                [25.7193374, 60.3692531],
+                [25.7192512, 60.3688521],
+                [25.7188192, 60.3685103],
+                [25.7181287, 60.3682965],
+                [25.6207821, 60.3516243],
             ]],
         },
     }],
 };
 
 export const permanentOverlay = persistentAtom<FeatureCollection | null>(
-    "permanentOverlay",
+    "permanentOverlay-100m",
     PORVOO_GAME_AREA,
     {
         encode: JSON.stringify,
@@ -88,7 +106,7 @@ export const mapGeoJSON = atom<FeatureCollection<
 > | null>(null);
 export const polyGeoJSON = persistentAtom<FeatureCollection<
     Polygon | MultiPolygon
-> | null>("polyGeoJSON", PORVOO_GAME_AREA, {
+> | null>("polyGeoJSON-100m", PORVOO_GAME_AREA, {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
