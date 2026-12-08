@@ -1,4 +1,5 @@
 import { inflateSync } from "node:zlib";
+import * as turf from "@turf/turf";
 import { describe, expect, it } from "vitest";
 
 import compressedStations from "@/lib/helsinki-stations.deflate.b64?raw";
@@ -40,5 +41,17 @@ describe("Helsinki station dataset", () => {
                     Number.isFinite(station.lng),
             ),
         ).toBe(true);
+
+        const buffers = stations.map((station) =>
+            turf.circle([station.lng, station.lat], 400, {
+                steps: 32,
+                units: "meters",
+            }),
+        );
+        const playArea = turf.union(turf.featureCollection(buffers));
+        expect(playArea).not.toBeNull();
+        expect(["Polygon", "MultiPolygon"]).toContain(
+            playArea?.geometry.type,
+        );
     });
 });
