@@ -148,14 +148,12 @@ export const Map = ({ className }: { className?: string }) => {
             await clearCache();
         }
 
-        let mapGeoData = mapGeoJSON.get();
+        const polyGeoData = polyGeoJSON.get();
+        let mapGeoData = polyGeoData ?? mapGeoJSON.get();
 
-        if (!mapGeoData) {
-            const polyGeoData = polyGeoJSON.get();
-            if (polyGeoData) {
-                mapGeoData = polyGeoData;
-                mapGeoJSON.set(polyGeoData);
-            } else {
+        if (polyGeoData) {
+            mapGeoJSON.set(polyGeoData);
+        } else if (!mapGeoData) {
                 await toast.promise(
                     determineMapBoundaries()
                         .then((x) => {
