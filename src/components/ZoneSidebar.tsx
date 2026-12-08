@@ -277,14 +277,10 @@ export const ZoneSidebar = () => {
 
             let circles = places.flatMap((place) => {
                 const center = turf.getCoord(place);
-                const centerPoint = turf.point(center);
 
-                // A station is eligible only when its center is inside the
-                // current playable area (including all question eliminations).
-                if (!turf.booleanPointInPolygon(centerPoint, playableArea)) {
-                    return [];
-                }
-
+                // Keep stations whose radius overlaps the playable area, even
+                // when the station center is just outside the boundary.
+                // The intersection below clips the zone to the legal area.
                 const circle = turf.circle(center, $hidingRadius, {
                     steps: 32,
                     units: $hidingRadiusUnits,
