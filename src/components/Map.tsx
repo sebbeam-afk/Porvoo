@@ -33,6 +33,7 @@ import { cn } from "@/lib/utils";
 import { applyQuestionsToMapGeoData, holedMask } from "@/maps";
 import { hiderifyQuestion } from "@/maps";
 import { clearCache, determineMapBoundaries } from "@/maps/api";
+import { initializeHelsinkiProject } from "@/lib/helsinki";
 
 import { DraggableMarkers } from "./DraggableMarkers";
 import { LeafletFullScreenButton } from "./LeafletFullScreenButton";
@@ -397,7 +398,12 @@ export const Map = ({ className }: { className?: string }) => {
     useEffect(() => {
         if (!map) return;
 
-        refreshQuestions(true);
+        initializeHelsinkiProject()
+            .then(() => refreshQuestions(true))
+            .catch((error) => {
+                console.error("Could not initialize Helsinki game area:", error);
+                toast.error("Could not load Helsinki station data.");
+            });
     }, [$questions, map, $hiderMode]);
 
     useEffect(() => {
