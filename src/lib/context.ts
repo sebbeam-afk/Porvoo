@@ -20,24 +20,24 @@ import {
 } from "@/maps/schema";
 
 export const mapGeoLocation = persistentAtom<OpenStreetMap>(
-    "mapGeoLocation",
+    "helsinki:mapGeoLocation",
     {
         type: "Feature",
         properties: {
-            osm_type: "R",
-            osm_id: 175905,
+            osm_type: "N",
+            osm_id: 0,
             osm_key: "place",
             osm_value: "city",
             type: "city",
-            name: "New York",
-            state: "New York",
-            country: "United States",
-            countrycode: "US",
-            extent: [40.91763, -74.258843, 40.476578, -73.700233],
+            name: "Helsinki / Helsingfors",
+            state: "Uusimaa",
+            country: "Finland",
+            countrycode: "FI",
+            extent: [60.25, 24.7, 60.08, 25.1],
         },
         geometry: {
             type: "Point",
-            coordinates: [40.7127281, -74.0060152],
+            coordinates: [60.1719, 24.9417],
         },
     },
     {
@@ -48,12 +48,12 @@ export const mapGeoLocation = persistentAtom<OpenStreetMap>(
 
 export const additionalMapGeoLocations = persistentAtom<
     AdditionalMapGeoLocations[]
->("additionalMapGeoLocations", [], {
+>("helsinki:additionalMapGeoLocations", [], {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
 export const permanentOverlay = persistentAtom<FeatureCollection | null>(
-    "permanentOverlay",
+    "helsinki:permanentOverlay",
     null,
     {
         encode: JSON.stringify,
@@ -66,12 +66,12 @@ export const mapGeoJSON = atom<FeatureCollection<
 > | null>(null);
 export const polyGeoJSON = persistentAtom<FeatureCollection<
     Polygon | MultiPolygon
-> | null>("polyGeoJSON", null, {
+> | null>("helsinki:polyGeoJSON", null, {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
 
-export const questions = persistentAtom<Questions>("questions", [], {
+export const questions = persistentAtom<Questions>("helsinki:questions", [], {
     encode: JSON.stringify,
     decode: (x) => questionsSchema.parse(JSON.parse(x)),
 });
@@ -88,20 +88,20 @@ export const questionModified = (..._: any[]) => {
 
 export const leafletMapContext = atom<Map | null>(null);
 
-export const defaultUnit = persistentAtom<Units>("defaultUnit", "miles");
+export const defaultUnit = persistentAtom<Units>("helsinki:defaultUnit", "meters");
 export const hiderMode = persistentAtom<
     | false
     | {
           latitude: number;
           longitude: number;
       }
->("isHiderMode", false, {
+>("helsinki:isHiderMode", false, {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
 export const triggerLocalRefresh = atom<number>(0);
 export const displayHidingZones = persistentAtom<boolean>(
-    "displayHidingZones",
+    "helsinki:displayHidingZones",
     false,
     {
         encode: JSON.stringify,
@@ -109,7 +109,7 @@ export const displayHidingZones = persistentAtom<boolean>(
     },
 );
 export const displayHidingZonesOptions = persistentAtom<string[]>(
-    "displayHidingZonesOptions",
+    "helsinki:displayHidingZonesOptions",
     ["[railway=station]"],
     {
         encode: JSON.stringify,
@@ -118,7 +118,7 @@ export const displayHidingZonesOptions = persistentAtom<string[]>(
 );
 export const displayHidingZonesStyle = persistentAtom<
     "zones" | "stations" | "no-overlap" | "no-display"
->("displayHidingZonesStyle", "zones");
+>("helsinki:displayHidingZonesStyle", "zones");
 export const questionFinishedMapData = atom<any>(null);
 
 export const trainStations = atom<StationCircle[]>([]);
@@ -131,15 +131,15 @@ onSet(trainStations, ({ newValue }) => {
 });
 
 export const useCustomStations = persistentAtom<boolean>(
-    "useCustomStations",
-    false,
+    "helsinki:useCustomStations",
+    true,
     {
         encode: JSON.stringify,
         decode: JSON.parse,
     },
 );
 export const customStations = persistentAtom<CustomStation[]>(
-    "customStations",
+    "helsinki:customStations",
     [],
     {
         encode: JSON.stringify,
@@ -147,7 +147,7 @@ export const customStations = persistentAtom<CustomStation[]>(
     },
 );
 export const mergeDuplicates = persistentAtom<boolean>(
-    "removeDuplicates",
+    "helsinki:removeDuplicates",
     false,
     {
         encode: JSON.stringify,
@@ -155,7 +155,7 @@ export const mergeDuplicates = persistentAtom<boolean>(
     },
 );
 export const includeDefaultStations = persistentAtom<boolean>(
-    "includeDefaultStations",
+    "helsinki:includeDefaultStations",
     false,
     {
         encode: JSON.stringify,
@@ -163,34 +163,34 @@ export const includeDefaultStations = persistentAtom<boolean>(
     },
 );
 export const animateMapMovements = persistentAtom<boolean>(
-    "animateMapMovements",
+    "helsinki:animateMapMovements",
     false,
     {
         encode: JSON.stringify,
         decode: JSON.parse,
     },
 );
-export const hidingRadius = persistentAtom<number>("hidingRadius", 0.5, {
+export const hidingRadius = persistentAtom<number>("helsinki:hidingRadius", 400, {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
 export const hidingRadiusUnits = persistentAtom<Units>(
-    "hidingRadiusUnits",
-    "miles",
+    "helsinki:hidingRadiusUnits",
+    "meters",
     {
         encode: JSON.stringify,
         decode: JSON.parse,
     },
 );
 export const disabledStations = persistentAtom<string[]>(
-    "disabledStations",
+    "helsinki:disabledStations",
     [],
     {
         encode: JSON.stringify,
         decode: JSON.parse,
     },
 );
-export const autoSave = persistentAtom<boolean>("autoSave", true, {
+export const autoSave = persistentAtom<boolean>("helsinki:autoSave", true, {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
@@ -213,7 +213,7 @@ export type CustomPreset = {
 };
 
 export const customPresets = persistentAtom<CustomPreset[]>(
-    "customPresets",
+    "helsinki:customPresets",
     [],
     {
         encode: JSON.stringify,
@@ -324,14 +324,14 @@ export const hidingZone = computed(
 
 export const drawingQuestionKey = atom<number>(-1);
 export const planningModeEnabled = persistentAtom<boolean>(
-    "planningModeEnabled",
+    "helsinki:planningModeEnabled",
     false,
     {
         encode: JSON.stringify,
         decode: JSON.parse,
     },
 );
-export const autoZoom = persistentAtom<boolean>("autoZoom", true, {
+export const autoZoom = persistentAtom<boolean>("helsinki:autoZoom", true, {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
@@ -340,21 +340,21 @@ export const isLoading = atom<boolean>(false);
 
 export const baseTileLayer = persistentAtom<
     "voyager" | "light" | "dark" | "transport" | "neighbourhood" | "osmcarto"
->("baseTileLayer", "voyager");
+>("helsinki:baseTileLayer", "voyager");
 export const thunderforestApiKey = persistentAtom<string>(
-    "thunderforestApiKey",
+    "helsinki:thunderforestApiKey",
     "",
     {
         encode: (value: string) => value,
         decode: (value: string) => value,
     },
 );
-export const followMe = persistentAtom<boolean>("followMe", false, {
+export const followMe = persistentAtom<boolean>("helsinki:followMe", false, {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
 export const defaultCustomQuestions = persistentAtom<boolean>(
-    "defaultCustomQuestions",
+    "helsinki:defaultCustomQuestions",
     false,
     {
         encode: JSON.stringify,
@@ -362,9 +362,9 @@ export const defaultCustomQuestions = persistentAtom<boolean>(
     },
 );
 
-export const pastebinApiKey = persistentAtom<string>("pastebinApiKey", "");
+export const pastebinApiKey = persistentAtom<string>("helsinki:pastebinApiKey", "");
 export const alwaysUsePastebin = persistentAtom<boolean>(
-    "alwaysUsePastebin",
+    "helsinki:alwaysUsePastebin",
     false,
     {
         encode: JSON.stringify,
@@ -372,14 +372,14 @@ export const alwaysUsePastebin = persistentAtom<boolean>(
     },
 );
 
-export const showTutorial = persistentAtom<boolean>("showTutorials", true, {
+export const showTutorial = persistentAtom<boolean>("helsinki:showTutorials", true, {
     encode: JSON.stringify,
     decode: JSON.parse,
 });
 export const tutorialStep = atom<number>(0);
 
 export const customInitPreference = persistentAtom<"ask" | "blank" | "prefill">(
-    "customInitPreference",
+    "helsinki:customInitPreference",
     "ask",
     {
         encode: JSON.stringify,
@@ -388,7 +388,7 @@ export const customInitPreference = persistentAtom<"ask" | "blank" | "prefill">(
 );
 
 export const allowGooglePlusCodes = persistentAtom<boolean>(
-    "allowGooglePlusCodes",
+    "helsinki:allowGooglePlusCodes",
     false,
     {
         encode: JSON.stringify,
@@ -397,10 +397,18 @@ export const allowGooglePlusCodes = persistentAtom<boolean>(
 );
 
 export const overpassHost = persistentAtom<string>(
-    "overpassHost",
+    "helsinki:overpassHost",
     "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
 );
 export const overpassCustomHost = persistentAtom<string>(
-    "overpassCustomHost",
+    "helsinki:overpassCustomHost",
     "",
+);
+
+
+// One-time initialization marker for the pre-deduplicated Helsinki HSL zone A data.
+export const helsinkiDataInitialized = persistentAtom<boolean>(
+    "helsinki:dataInitialized",
+    false,
+    { encode: JSON.stringify, decode: JSON.parse },
 );
