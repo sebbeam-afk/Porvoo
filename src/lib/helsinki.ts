@@ -32,7 +32,18 @@ export async function initializeHelsinkiProject(): Promise<void> {
             .stream()
             .pipeThrough(new DecompressionStream("deflate"));
         const json = await new Response(stream).text();
-        stations = JSON.parse(json) as CustomStation[];
+        const parsed = JSON.parse(json) as
+            | CustomStation[]
+            | { customStations?: CustomStation[]; stations?: CustomStation[] };
+        stations = Array.isArray(parsed)
+            ? parsed
+            : parsed.customStations ?? parsed.stations ?? [];
+
+        if (stations.length !== 148) {
+            throw new Error(
+                `Expected 148 curated Helsinki stations, received ${stations.length}`,
+            );
+        }
 
         customStations.set(stations);
         useCustomStations.set(true);
