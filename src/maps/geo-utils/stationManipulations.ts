@@ -14,7 +14,7 @@ export async function mergeDuplicateStation(
     places: StationPlace[],
     radius: number,
     units: turf.Units,
-): StationPlace[] {
+): Promise<StationPlace[]> {
     // The Helsinki station list has already been deduplicated using GTFS
     // platform/interchange relationships. Distance-based merging can collapse
     // distinct stations that happen to share a name, so preserve every entry.
@@ -49,7 +49,7 @@ export async function checkIfStationsShareZones(
     station2: Location,
     radius: number,
     units: turf.Units,
-): boolean {
+): Promise<boolean> {
     // Convert to turf points
     const point1 = turf.point([
         station1.coordinates[0],
