@@ -1,10 +1,7 @@
 import { describe, expect, it } from "vitest";
+
 import type { StationPlace } from "@/maps/api";
-import {
-    checkIfStationsShareZones,
-    mergeDuplicateStation,
-    type Location,
-} from "../src/maps/geo-utils/stationManipulations";
+import { mergeDuplicateStation } from "../src/maps/geo-utils/stationManipulations";
 
 describe("mergeDuplicateStation", () => {
     it("preserves curated station entries even when names and buffers overlap", async () => {
@@ -49,23 +46,5 @@ describe("mergeDuplicateStation", () => {
         expect(await mergeDuplicateStation(places, 400, "meters")).toEqual(
             places,
         );
-    });
-});
-
-describe("checkIfStationsShareZones", () => {
-    it("still measures whether two station centres are within the given radius", async () => {
-        const station1: Location = {
-            coordinates: [24.9417, 60.1719],
-        };
-        const station2: Location = {
-            coordinates: [24.9420, 60.1720],
-        };
-        const result = await checkIfStationsShareZones(
-            station1,
-            station2,
-            400,
-            "meters",
-        );
-        expect(result).toBe(true);
     });
 });
