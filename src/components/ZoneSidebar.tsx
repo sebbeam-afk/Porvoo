@@ -559,14 +559,14 @@ export const ZoneSidebar = () => {
                             <SidebarMenuItem className={MENU_ITEM_CLASSNAME}>
                                 <div className="flex flex-row items-center justify-between w-full">
                                     <Label className="font-semibold font-poppins">
-                                        Merge duplicated stations?
+                                        Merge duplicated stations? (disabled for Helsinki)
                                     </Label>
                                     <Checkbox
                                         checked={mergeDuplicates}
                                         onCheckedChange={(v) =>
                                             mergeDuplicatesAtom.set(!!v)
                                         }
-                                        disabled={$isLoading}
+                                        disabled
                                     />
                                 </div>
                             </SidebarMenuItem>
