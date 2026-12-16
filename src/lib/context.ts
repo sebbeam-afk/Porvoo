@@ -342,7 +342,7 @@ export const useCustomStations = persistentAtom<boolean>(
     },
 );
 export const customStations = persistentAtom<CustomStation[]>(
-    "customStations",
+    "customStations-porvoo-dedup-v1",
     porvooConfig.customStations,
     {
         encode: JSON.stringify,
