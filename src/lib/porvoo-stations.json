@@ -156,12 +156,6 @@
       "lng": 25.6270248
     },
     {
-      "id": "node/411733182",
-      "name": "Vuorenpeikontie",
-      "lat": 60.3615064,
-      "lng": 25.6233107
-    },
-    {
       "id": "node/411733193",
       "name": "Kansakoulutie",
       "lat": 60.3674109,
@@ -210,12 +204,6 @@
       "lng": 25.6957023
     },
     {
-      "id": "node/431914381",
-      "name": "Kevätkummun lipy",
-      "lat": 60.3913899,
-      "lng": 25.6903388
-    },
-    {
       "id": "node/431955898",
       "name": "Erämiehenkatu",
       "lat": 60.3928499,
@@ -256,12 +244,6 @@
       "name": "Ölstens",
       "lat": 60.375152,
       "lng": 25.5988742
-    },
-    {
-      "id": "node/1301158200",
-      "name": "Sannaistenkatu",
-      "lat": 60.398325,
-      "lng": 25.6821212
     },
     {
       "id": "node/1654996305",
@@ -414,12 +396,6 @@
       "lng": 25.6997745
     },
     {
-      "id": "node/6241411310",
-      "name": "Asentajantie",
-      "lat": 60.4024341,
-      "lng": 25.6900638
-    },
-    {
       "id": "node/6241411358",
       "name": "Ampumaradantie",
       "lat": 60.4094011,
@@ -442,12 +418,6 @@
       "name": "Pellavapolku",
       "lat": 60.3820257,
       "lng": 25.6149812
-    },
-    {
-      "id": "node/6241412780",
-      "name": "Rukkitie",
-      "lat": 60.3821675,
-      "lng": 25.6182715
     },
     {
       "id": "node/6241413585",
@@ -568,18 +538,6 @@
       "name": "Huhtisen koulu",
       "lat": 60.4096652,
       "lng": 25.6645544
-    },
-    {
-      "id": "node/6241413666",
-      "name": "Hirvipolku",
-      "lat": 60.4092809,
-      "lng": 25.6710559
-    },
-    {
-      "id": "node/6241413671",
-      "name": "Jernböle",
-      "lat": 60.4086025,
-      "lng": 25.6580876
     },
     {
       "id": "node/6241413673",
