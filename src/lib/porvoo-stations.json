@@ -138,12 +138,6 @@
       "lng": 25.6184911
     },
     {
-      "id": "node/411733176",
-      "name": "Ajurintie",
-      "lat": 60.3730493,
-      "lng": 25.6270248
-    },
-    {
       "id": "node/411733193",
       "name": "Kansakoulutie",
       "lat": 60.3674109,
@@ -202,12 +196,6 @@
       "name": "Puistotie P",
       "lat": 60.3606735,
       "lng": 25.6309591
-    },
-    {
-      "id": "node/438600105",
-      "name": "Voimatie P",
-      "lat": 60.3853277,
-      "lng": 25.6394116
     },
     {
       "id": "node/438604801",
@@ -348,12 +336,6 @@
       "lng": 25.6971654
     },
     {
-      "id": "node/6241410360",
-      "name": "Porvoon sairaala",
-      "lat": 60.3759689,
-      "lng": 25.6979579
-    },
-    {
       "id": "node/6241410363",
       "name": "Tarkkinen P",
       "lat": 60.3728021,
@@ -436,12 +418,6 @@
       "name": "Viljandinaukio",
       "lat": 60.3903145,
       "lng": 25.6856358
-    },
-    {
-      "id": "node/6241413622",
-      "name": "Puutarhakatu I",
-      "lat": 60.3916711,
-      "lng": 25.6802105
     },
     {
       "id": "node/6241413623",
@@ -562,12 +538,6 @@
       "name": "Tulliportinkatu E",
       "lat": 60.3966935,
       "lng": 25.6806471
-    },
-    {
-      "id": "node/1882884075",
-      "name": "Hornhattulantie",
-      "lat": 60.39037664999999,
-      "lng": 25.62742765
     },
     {
       "id": "node/177369681",
