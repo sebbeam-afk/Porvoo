@@ -1,0 +1,2292 @@
+{
+  "title": "Porvoo/Borgå – sammanslagna hållplatser",
+  "method": {
+    "nameMatching": "Samma normaliserade hållplatsnamn efter att riktningssuffix P/E/L/I tagits bort.",
+    "pairing": "Endast motsatta suffixpar P–E eller L–I.",
+    "maxDistanceMeters": 100,
+    "coordinate": "Mittpunkt mellan de två ursprungliga hållplatskoordinaterna.",
+    "unchanged": "Hållplatser med liknande namn på olika platser och hållplatser utan ett motsatt suffixpar behålls."
+  },
+  "originalStopCount": 302,
+  "mergedPairs": 99,
+  "resultingStopCount": 203,
+  "groups": [
+    {
+      "mergedName": "Lehtimäki",
+      "mergedId": "node/191950192",
+      "center": {
+        "lat": 60.3676768,
+        "lng": 25.6175232
+      },
+      "distanceBetweenOriginalStopsM": 97,
+      "originalStops": [
+        {
+          "id": "node/191950192",
+          "name": "Lehtimäki E",
+          "lat": 60.3673038,
+          "lng": 25.6170581
+        },
+        {
+          "id": "node/191950196",
+          "name": "Lehtimäki P",
+          "lat": 60.3680497,
+          "lng": 25.6179882
+        }
+      ]
+    },
+    {
+      "mergedName": "Lähdemäenkatu",
+      "mergedId": "node/411733171",
+      "center": {
+        "lat": 60.356187,
+        "lng": 25.6184911
+      },
+      "distanceBetweenOriginalStopsM": 48,
+      "originalStops": [
+        {
+          "id": "node/411733171",
+          "name": "Lähdemäenkatu E",
+          "lat": 60.3563853,
+          "lng": 25.6183229
+        },
+        {
+          "id": "node/8507279207",
+          "name": "Lähdemäenkatu P",
+          "lat": 60.3559886,
+          "lng": 25.6186593
+        }
+      ]
+    },
+    {
+      "mergedName": "Ajurintie",
+      "mergedId": "node/411733176",
+      "center": {
+        "lat": 60.3730493,
+        "lng": 25.6270248
+      },
+      "distanceBetweenOriginalStopsM": 15,
+      "originalStops": [
+        {
+          "id": "node/411733176",
+          "name": "Ajurintie P",
+          "lat": 60.3729929,
+          "lng": 25.6271015
+        },
+        {
+          "id": "node/411733177",
+          "name": "Ajurintie E",
+          "lat": 60.3731056,
+          "lng": 25.6269481
+        }
+      ]
+    },
+    {
+      "mergedName": "Vuorenpeikontie",
+      "mergedId": "node/411733182",
+      "center": {
+        "lat": 60.3615064,
+        "lng": 25.6233107
+      },
+      "distanceBetweenOriginalStopsM": 56,
+      "originalStops": [
+        {
+          "id": "node/411733182",
+          "name": "Vuorenpeikontie P",
+          "lat": 60.361258,
+          "lng": 25.623249
+        },
+        {
+          "id": "node/2107670030",
+          "name": "Vuorenpeikontie E",
+          "lat": 60.3617548,
+          "lng": 25.6233723
+        }
+      ]
+    },
+    {
+      "mergedName": "Kevätkukantie",
+      "mergedId": "node/411733189",
+      "center": {
+        "lat": 60.3636229,
+        "lng": 25.6263862
+      },
+      "distanceBetweenOriginalStopsM": 23,
+      "originalStops": [
+        {
+          "id": "node/411733189",
+          "name": "Kevätkukantie E",
+          "lat": 60.3636028,
+          "lng": 25.6261774
+        },
+        {
+          "id": "node/8507279204",
+          "name": "Kevätkukantie P",
+          "lat": 60.363643,
+          "lng": 25.6265951
+        }
+      ]
+    },
+    {
+      "mergedName": "Purokatu",
+      "mergedId": "node/411733192",
+      "center": {
+        "lat": 60.369435,
+        "lng": 25.6309865
+      },
+      "distanceBetweenOriginalStopsM": 80,
+      "originalStops": [
+        {
+          "id": "node/411733192",
+          "name": "Purokatu I",
+          "lat": 60.3691805,
+          "lng": 25.6315026
+        },
+        {
+          "id": "node/6241413598",
+          "name": "Purokatu L",
+          "lat": 60.3696895,
+          "lng": 25.6304704
+        }
+      ]
+    },
+    {
+      "mergedName": "Kansakoulutie",
+      "mergedId": "node/411733193",
+      "center": {
+        "lat": 60.3674109,
+        "lng": 25.6367253
+      },
+      "distanceBetweenOriginalStopsM": 29,
+      "originalStops": [
+        {
+          "id": "node/411733193",
+          "name": "Kansakoulutie E",
+          "lat": 60.3672871,
+          "lng": 25.6368029
+        },
+        {
+          "id": "node/8507279198",
+          "name": "Kansakoulutie P",
+          "lat": 60.3675347,
+          "lng": 25.6366478
+        }
+      ]
+    },
+    {
+      "mergedName": "Palokuja",
+      "mergedId": "node/411733195",
+      "center": {
+        "lat": 60.362495,
+        "lng": 25.6397118
+      },
+      "distanceBetweenOriginalStopsM": 26,
+      "originalStops": [
+        {
+          "id": "node/411733195",
+          "name": "Palokuja P",
+          "lat": 60.3625884,
+          "lng": 25.6398523
+        },
+        {
+          "id": "node/8507279199",
+          "name": "Palokuja E",
+          "lat": 60.3624017,
+          "lng": 25.6395712
+        }
+      ]
+    },
+    {
+      "mergedName": "Hamarin urheilukenttä",
+      "mergedId": "node/411733196",
+      "center": {
+        "lat": 60.3657212,
+        "lng": 25.6391911
+      },
+      "distanceBetweenOriginalStopsM": 62,
+      "originalStops": [
+        {
+          "id": "node/411733196",
+          "name": "Hamarin urheilukenttä E",
+          "lat": 60.3654433,
+          "lng": 25.6392072
+        },
+        {
+          "id": "node/6241413587",
+          "name": "Hamarin urheilukenttä P",
+          "lat": 60.3659992,
+          "lng": 25.6391749
+        }
+      ]
+    },
+    {
+      "mergedName": "Pääskytien koulu",
+      "mergedId": "node/411733718",
+      "center": {
+        "lat": 60.3772657,
+        "lng": 25.6393343
+      },
+      "distanceBetweenOriginalStopsM": 73,
+      "originalStops": [
+        {
+          "id": "node/411733718",
+          "name": "Pääskytien koulu E",
+          "lat": 60.3769406,
+          "lng": 25.6394326
+        },
+        {
+          "id": "node/438483696",
+          "name": "Pääskytien koulu P",
+          "lat": 60.3775908,
+          "lng": 25.6392361
+        }
+      ]
+    },
+    {
+      "mergedName": "Sairaalantie",
+      "mergedId": "node/431338974",
+      "center": {
+        "lat": 60.3798428,
+        "lng": 25.6946339
+      },
+      "distanceBetweenOriginalStopsM": 79,
+      "originalStops": [
+        {
+          "id": "node/431338974",
+          "name": "Sairaalantie P",
+          "lat": 60.3801963,
+          "lng": 25.6945901
+        },
+        {
+          "id": "node/431338983",
+          "name": "Sairaalantie E",
+          "lat": 60.3794893,
+          "lng": 25.6946777
+        }
+      ]
+    },
+    {
+      "mergedName": "Majavantie",
+      "mergedId": "node/431886804",
+      "center": {
+        "lat": 60.3828759,
+        "lng": 25.6984431
+      },
+      "distanceBetweenOriginalStopsM": 32,
+      "originalStops": [
+        {
+          "id": "node/431886804",
+          "name": "Majavantie P",
+          "lat": 60.3830193,
+          "lng": 25.6984411
+        },
+        {
+          "id": "node/431886811",
+          "name": "Majavantie E",
+          "lat": 60.3827326,
+          "lng": 25.6984452
+        }
+      ]
+    },
+    {
+      "mergedName": "Lohentie",
+      "mergedId": "node/431886815",
+      "center": {
+        "lat": 60.3854003,
+        "lng": 25.69602
+      },
+      "distanceBetweenOriginalStopsM": 54,
+      "originalStops": [
+        {
+          "id": "node/431886815",
+          "name": "Lohentie P",
+          "lat": 60.3856423,
+          "lng": 25.6959807
+        },
+        {
+          "id": "node/431886819",
+          "name": "Lohentie E",
+          "lat": 60.3851584,
+          "lng": 25.6960593
+        }
+      ]
+    },
+    {
+      "mergedName": "Kalevanväylä",
+      "mergedId": "node/431886838",
+      "center": {
+        "lat": 60.3892553,
+        "lng": 25.7028876
+      },
+      "distanceBetweenOriginalStopsM": 62,
+      "originalStops": [
+        {
+          "id": "node/431886838",
+          "name": "Kalevanväylä E",
+          "lat": 60.3891963,
+          "lng": 25.7023392
+        },
+        {
+          "id": "node/6241411308",
+          "name": "Kalevanväylä P",
+          "lat": 60.3893143,
+          "lng": 25.703436
+        }
+      ]
+    },
+    {
+      "mergedName": "Kevätkummun koulu",
+      "mergedId": "node/431886844",
+      "center": {
+        "lat": 60.3878672,
+        "lng": 25.6969141
+      },
+      "distanceBetweenOriginalStopsM": 77,
+      "originalStops": [
+        {
+          "id": "node/431886844",
+          "name": "Kevätkummun koulu E",
+          "lat": 60.3877949,
+          "lng": 25.696227
+        },
+        {
+          "id": "node/6241411309",
+          "name": "Kevätkummun koulu P",
+          "lat": 60.3879396,
+          "lng": 25.6976012
+        }
+      ]
+    },
+    {
+      "mergedName": "Skaftkärr",
+      "mergedId": "node/431902661",
+      "center": {
+        "lat": 60.3923897,
+        "lng": 25.7054345
+      },
+      "distanceBetweenOriginalStopsM": 49,
+      "originalStops": [
+        {
+          "id": "node/431902661",
+          "name": "Skaftkärr E",
+          "lat": 60.3921713,
+          "lng": 25.7054503
+        },
+        {
+          "id": "node/431902668",
+          "name": "Skaftkärr P",
+          "lat": 60.3926082,
+          "lng": 25.7054187
+        }
+      ]
+    },
+    {
+      "mergedName": "Valhallantie",
+      "mergedId": "node/431902671",
+      "center": {
+        "lat": 60.3942088,
+        "lng": 25.7027998
+      },
+      "distanceBetweenOriginalStopsM": 25,
+      "originalStops": [
+        {
+          "id": "node/431902671",
+          "name": "Valhallantie L",
+          "lat": 60.3942173,
+          "lng": 25.7025768
+        },
+        {
+          "id": "node/6241411307",
+          "name": "Valhallantie I",
+          "lat": 60.3942004,
+          "lng": 25.7030229
+        }
+      ]
+    },
+    {
+      "mergedName": "Viikinkitie",
+      "mergedId": "node/431914379",
+      "center": {
+        "lat": 60.3925677,
+        "lng": 25.6957023
+      },
+      "distanceBetweenOriginalStopsM": 33,
+      "originalStops": [
+        {
+          "id": "node/431914379",
+          "name": "Viikinkitie L",
+          "lat": 60.3925703,
+          "lng": 25.6954008
+        },
+        {
+          "id": "node/431914380",
+          "name": "Viikinkitie I",
+          "lat": 60.3925651,
+          "lng": 25.6960038
+        }
+      ]
+    },
+    {
+      "mergedName": "Kevätkummun lipy",
+      "mergedId": "node/431914381",
+      "center": {
+        "lat": 60.3913899,
+        "lng": 25.6903388
+      },
+      "distanceBetweenOriginalStopsM": 79,
+      "originalStops": [
+        {
+          "id": "node/431914381",
+          "name": "Kevätkummun lipy P",
+          "lat": 60.391736,
+          "lng": 25.6901804
+        },
+        {
+          "id": "node/6241413619",
+          "name": "Kevätkummun lipy E",
+          "lat": 60.3910438,
+          "lng": 25.6904971
+        }
+      ]
+    },
+    {
+      "mergedName": "Kompassitie",
+      "mergedId": "node/431914382",
+      "center": {
+        "lat": 60.3915808,
+        "lng": 25.6914425
+      },
+      "distanceBetweenOriginalStopsM": 31,
+      "originalStops": [
+        {
+          "id": "node/431914382",
+          "name": "Kompassitie E",
+          "lat": 60.391697,
+          "lng": 25.691591
+        },
+        {
+          "id": "node/431914383",
+          "name": "Kompassitie P",
+          "lat": 60.3914647,
+          "lng": 25.691294
+        }
+      ]
+    },
+    {
+      "mergedName": "Erämiehenkatu",
+      "mergedId": "node/431955898",
+      "center": {
+        "lat": 60.3928499,
+        "lng": 25.6858236
+      },
+      "distanceBetweenOriginalStopsM": 92,
+      "originalStops": [
+        {
+          "id": "node/431955898",
+          "name": "Erämiehenkatu I",
+          "lat": 60.3926544,
+          "lng": 25.686563
+        },
+        {
+          "id": "node/431955936",
+          "name": "Erämiehenkatu L",
+          "lat": 60.3930455,
+          "lng": 25.6850843
+        }
+      ]
+    },
+    {
+      "mergedName": "Turkkurinkatu",
+      "mergedId": "node/431959605",
+      "center": {
+        "lat": 60.3936449,
+        "lng": 25.6812236
+      },
+      "distanceBetweenOriginalStopsM": 41,
+      "originalStops": [
+        {
+          "id": "node/431959605",
+          "name": "Turkkurinkatu I",
+          "lat": 60.393647,
+          "lng": 25.6808499
+        },
+        {
+          "id": "node/431959617",
+          "name": "Turkkurinkatu L",
+          "lat": 60.3936428,
+          "lng": 25.6815974
+        }
+      ]
+    },
+    {
+      "mergedName": "Gammelbacka",
+      "mergedId": "node/438483631",
+      "center": {
+        "lat": 60.3753442,
+        "lng": 25.6315106
+      },
+      "distanceBetweenOriginalStopsM": 31,
+      "originalStops": [
+        {
+          "id": "node/438483631",
+          "name": "Gammelbacka P",
+          "lat": 60.375214,
+          "lng": 25.6314054
+        },
+        {
+          "id": "node/438483651",
+          "name": "Gammelbacka E",
+          "lat": 60.3754743,
+          "lng": 25.6316159
+        }
+      ]
+    },
+    {
+      "mergedName": "Viertokuja",
+      "mergedId": "node/438483661",
+      "center": {
+        "lat": 60.3758522,
+        "lng": 25.6355999
+      },
+      "distanceBetweenOriginalStopsM": 56,
+      "originalStops": [
+        {
+          "id": "node/438483661",
+          "name": "Viertokuja L",
+          "lat": 60.3758737,
+          "lng": 25.6350944
+        },
+        {
+          "id": "node/438483667",
+          "name": "Viertokuja I",
+          "lat": 60.3758306,
+          "lng": 25.6361055
+        }
+      ]
+    },
+    {
+      "mergedName": "Peipontie",
+      "mergedId": "node/438483675",
+      "center": {
+        "lat": 60.3760513,
+        "lng": 25.6393121
+      },
+      "distanceBetweenOriginalStopsM": 33,
+      "originalStops": [
+        {
+          "id": "node/438483675",
+          "name": "Peipontie E",
+          "lat": 60.3759508,
+          "lng": 25.6390892
+        },
+        {
+          "id": "node/438483685",
+          "name": "Peipontie P",
+          "lat": 60.3761517,
+          "lng": 25.639535
+        }
+      ]
+    },
+    {
+      "mergedName": "Emännäntie",
+      "mergedId": "node/438486709",
+      "center": {
+        "lat": 60.3798976,
+        "lng": 25.6352513
+      },
+      "distanceBetweenOriginalStopsM": 17,
+      "originalStops": [
+        {
+          "id": "node/438486709",
+          "name": "Emännäntie E",
+          "lat": 60.3798897,
+          "lng": 25.6350967
+        },
+        {
+          "id": "node/8507279190",
+          "name": "Emännäntie P",
+          "lat": 60.3799055,
+          "lng": 25.635406
+        }
+      ]
+    },
+    {
+      "mergedName": "Partiomiehentie",
+      "mergedId": "node/438600111",
+      "center": {
+        "lat": 60.3864995,
+        "lng": 25.6399459
+      },
+      "distanceBetweenOriginalStopsM": 54,
+      "originalStops": [
+        {
+          "id": "node/438600111",
+          "name": "Partiomiehentie P",
+          "lat": 60.3866861,
+          "lng": 25.6402547
+        },
+        {
+          "id": "node/6241413604",
+          "name": "Partiomiehentie E",
+          "lat": 60.386313,
+          "lng": 25.6396372
+        }
+      ]
+    },
+    {
+      "mergedName": "Strömborgska skolan",
+      "mergedId": "node/438604784",
+      "center": {
+        "lat": 60.3882378,
+        "lng": 25.6416992
+      },
+      "distanceBetweenOriginalStopsM": 42,
+      "originalStops": [
+        {
+          "id": "node/438604784",
+          "name": "Strömborgska skolan E",
+          "lat": 60.3881114,
+          "lng": 25.6414109
+        },
+        {
+          "id": "node/438604786",
+          "name": "Strömborgska skolan P",
+          "lat": 60.3883641,
+          "lng": 25.6419874
+        }
+      ]
+    },
+    {
+      "mergedName": "Näsintie",
+      "mergedId": "node/438604788",
+      "center": {
+        "lat": 60.3896498,
+        "lng": 25.6447661
+      },
+      "distanceBetweenOriginalStopsM": 72,
+      "originalStops": [
+        {
+          "id": "node/438604788",
+          "name": "Näsintie L",
+          "lat": 60.3897448,
+          "lng": 25.6441411
+        },
+        {
+          "id": "node/438604790",
+          "name": "Näsintie I",
+          "lat": 60.3895549,
+          "lng": 25.645391
+        }
+      ]
+    },
+    {
+      "mergedName": "Hautausmaa",
+      "mergedId": "node/438604791",
+      "center": {
+        "lat": 60.3911712,
+        "lng": 25.6480505
+      },
+      "distanceBetweenOriginalStopsM": 51,
+      "originalStops": [
+        {
+          "id": "node/438604791",
+          "name": "Hautausmaa L",
+          "lat": 60.3913706,
+          "lng": 25.6482704
+        },
+        {
+          "id": "node/1882884074",
+          "name": "Hautausmaa I",
+          "lat": 60.3909717,
+          "lng": 25.6478306
+        }
+      ]
+    },
+    {
+      "mergedName": "Näsinmäentie",
+      "mergedId": "node/438604801",
+      "center": {
+        "lat": 60.3928774,
+        "lng": 25.6551617
+      },
+      "distanceBetweenOriginalStopsM": 99,
+      "originalStops": [
+        {
+          "id": "node/438604801",
+          "name": "Näsinmäentie I",
+          "lat": 60.3929842,
+          "lng": 25.6560336
+        },
+        {
+          "id": "node/2203498743",
+          "name": "Näsinmäentie L",
+          "lat": 60.3927706,
+          "lng": 25.6542898
+        }
+      ]
+    },
+    {
+      "mergedName": "Tykkimiehentie",
+      "mergedId": "node/706114015",
+      "center": {
+        "lat": 60.3874989,
+        "lng": 25.6306308
+      },
+      "distanceBetweenOriginalStopsM": 68,
+      "originalStops": [
+        {
+          "id": "node/706114015",
+          "name": "Tykkimiehentie L",
+          "lat": 60.3873239,
+          "lng": 25.6301232
+        },
+        {
+          "id": "node/706114022",
+          "name": "Tykkimiehentie I",
+          "lat": 60.3876738,
+          "lng": 25.6311384
+        }
+      ]
+    },
+    {
+      "mergedName": "Ölstens",
+      "mergedId": "node/873888286",
+      "center": {
+        "lat": 60.375152,
+        "lng": 25.5988742
+      },
+      "distanceBetweenOriginalStopsM": 98,
+      "originalStops": [
+        {
+          "id": "node/873888286",
+          "name": "Ölstens L",
+          "lat": 60.3750251,
+          "lng": 25.5980185
+        },
+        {
+          "id": "node/2191555699",
+          "name": "Ölstens I",
+          "lat": 60.375279,
+          "lng": 25.5997298
+        }
+      ]
+    },
+    {
+      "mergedName": "Sannaistenkatu",
+      "mergedId": "node/1301158200",
+      "center": {
+        "lat": 60.398325,
+        "lng": 25.6821212
+      },
+      "distanceBetweenOriginalStopsM": 55,
+      "originalStops": [
+        {
+          "id": "node/1301158200",
+          "name": "Sannaistenkatu P",
+          "lat": 60.398088,
+          "lng": 25.6819703
+        },
+        {
+          "id": "node/1301158224",
+          "name": "Sannaistenkatu E",
+          "lat": 60.3985619,
+          "lng": 25.682272
+        }
+      ]
+    },
+    {
+      "mergedName": "Haikkoon kartano",
+      "mergedId": "node/1654996305",
+      "center": {
+        "lat": 60.3527859,
+        "lng": 25.6203414
+      },
+      "distanceBetweenOriginalStopsM": 72,
+      "originalStops": [
+        {
+          "id": "node/1654996305",
+          "name": "Haikkoon kartano E",
+          "lat": 60.3524726,
+          "lng": 25.6201887
+        },
+        {
+          "id": "node/1654996311",
+          "name": "Haikkoon kartano P",
+          "lat": 60.3530992,
+          "lng": 25.620494
+        }
+      ]
+    },
+    {
+      "mergedName": "Harabackankatu",
+      "mergedId": "node/1882884072",
+      "center": {
+        "lat": 60.3922393,
+        "lng": 25.609283
+      },
+      "distanceBetweenOriginalStopsM": 61,
+      "originalStops": [
+        {
+          "id": "node/1882884072",
+          "name": "Harabackankatu E",
+          "lat": 60.3920169,
+          "lng": 25.6096081
+        },
+        {
+          "id": "node/1882884073",
+          "name": "Harabackankatu P",
+          "lat": 60.3924617,
+          "lng": 25.6089578
+        }
+      ]
+    },
+    {
+      "mergedName": "Haikkoo th",
+      "mergedId": "node/1883027843",
+      "center": {
+        "lat": 60.3617598,
+        "lng": 25.6111299
+      },
+      "distanceBetweenOriginalStopsM": 61,
+      "originalStops": [
+        {
+          "id": "node/1883027843",
+          "name": "Haikkoo th E",
+          "lat": 60.3616183,
+          "lng": 25.6106574
+        },
+        {
+          "id": "node/1883027845",
+          "name": "Haikkoo th P",
+          "lat": 60.3619013,
+          "lng": 25.6116023
+        }
+      ]
+    },
+    {
+      "mergedName": "Vuokkotie",
+      "mergedId": "node/1883027866",
+      "center": {
+        "lat": 60.3651047,
+        "lng": 25.6225186
+      },
+      "distanceBetweenOriginalStopsM": 66,
+      "originalStops": [
+        {
+          "id": "node/1883027866",
+          "name": "Vuokkotie E",
+          "lat": 60.3648651,
+          "lng": 25.6228787
+        },
+        {
+          "id": "node/1883027895",
+          "name": "Vuokkotie P",
+          "lat": 60.3653443,
+          "lng": 25.6221585
+        }
+      ]
+    },
+    {
+      "mergedName": "Alkrog",
+      "mergedId": "node/1883028055",
+      "center": {
+        "lat": 60.3765138,
+        "lng": 25.6304862
+      },
+      "distanceBetweenOriginalStopsM": 59,
+      "originalStops": [
+        {
+          "id": "node/1883028055",
+          "name": "Alkrog E",
+          "lat": 60.3767704,
+          "lng": 25.6306073
+        },
+        {
+          "id": "node/8507279194",
+          "name": "Alkrog P",
+          "lat": 60.3762573,
+          "lng": 25.630365
+        }
+      ]
+    },
+    {
+      "mergedName": "Peippola",
+      "mergedId": "node/1883028083",
+      "center": {
+        "lat": 60.3788487,
+        "lng": 25.6352719
+      },
+      "distanceBetweenOriginalStopsM": 40,
+      "originalStops": [
+        {
+          "id": "node/1883028083",
+          "name": "Peippola E",
+          "lat": 60.3790274,
+          "lng": 25.635317
+        },
+        {
+          "id": "node/8507279191",
+          "name": "Peippola P",
+          "lat": 60.37867,
+          "lng": 25.6352267
+        }
+      ]
+    },
+    {
+      "mergedName": "Taidetehdas",
+      "mergedId": "node/3561650923",
+      "center": {
+        "lat": 60.389313,
+        "lng": 25.6579785
+      },
+      "distanceBetweenOriginalStopsM": 33,
+      "originalStops": [
+        {
+          "id": "node/3561650923",
+          "name": "Taidetehdas L",
+          "lat": 60.3893863,
+          "lng": 25.6577207
+        },
+        {
+          "id": "node/3561650924",
+          "name": "Taidetehdas I",
+          "lat": 60.3892398,
+          "lng": 25.6582364
+        }
+      ]
+    },
+    {
+      "mergedName": "Skarpens",
+      "mergedId": "node/3613375110",
+      "center": {
+        "lat": 60.4118133,
+        "lng": 25.6782134
+      },
+      "distanceBetweenOriginalStopsM": 67,
+      "originalStops": [
+        {
+          "id": "node/3613375110",
+          "name": "Skarpens E",
+          "lat": 60.4120881,
+          "lng": 25.6779693
+        },
+        {
+          "id": "node/3613375111",
+          "name": "Skarpens P",
+          "lat": 60.4115385,
+          "lng": 25.6784574
+        }
+      ]
+    },
+    {
+      "mergedName": "Tikantie",
+      "mergedId": "node/3613437570",
+      "center": {
+        "lat": 60.4062417,
+        "lng": 25.6768785
+      },
+      "distanceBetweenOriginalStopsM": 70,
+      "originalStops": [
+        {
+          "id": "node/3613437570",
+          "name": "Tikantie P",
+          "lat": 60.4065333,
+          "lng": 25.6771076
+        },
+        {
+          "id": "node/3613437571",
+          "name": "Tikantie E",
+          "lat": 60.4059501,
+          "lng": 25.6766494
+        }
+      ]
+    },
+    {
+      "mergedName": "Jakarinkatu",
+      "mergedId": "node/3620589869",
+      "center": {
+        "lat": 60.3985828,
+        "lng": 25.6749822
+      },
+      "distanceBetweenOriginalStopsM": 16,
+      "originalStops": [
+        {
+          "id": "node/3620589869",
+          "name": "Jakarinkatu E",
+          "lat": 60.3985739,
+          "lng": 25.6748365
+        },
+        {
+          "id": "node/8506539672",
+          "name": "Jakarinkatu P",
+          "lat": 60.3985916,
+          "lng": 25.6751279
+        }
+      ]
+    },
+    {
+      "mergedName": "Aurinkolaaksontie",
+      "mergedId": "node/3620607383",
+      "center": {
+        "lat": 60.3810162,
+        "lng": 25.7082209
+      },
+      "distanceBetweenOriginalStopsM": 19,
+      "originalStops": [
+        {
+          "id": "node/3620607383",
+          "name": "Aurinkolaaksontie P",
+          "lat": 60.381087,
+          "lng": 25.7083159
+        },
+        {
+          "id": "node/9370072621",
+          "name": "Aurinkolaaksontie E",
+          "lat": 60.3809453,
+          "lng": 25.708126
+        }
+      ]
+    },
+    {
+      "mergedName": "Rötnäs",
+      "mergedId": "node/3793375546",
+      "center": {
+        "lat": 60.3693451,
+        "lng": 25.7173223
+      },
+      "distanceBetweenOriginalStopsM": 50,
+      "originalStops": [
+        {
+          "id": "node/3793375546",
+          "name": "Rötnäs E",
+          "lat": 60.3691453,
+          "lng": 25.7175376
+        },
+        {
+          "id": "node/6241410366",
+          "name": "Rötnäs P",
+          "lat": 60.3695449,
+          "lng": 25.7171069
+        }
+      ]
+    },
+    {
+      "mergedName": "Kärrilä",
+      "mergedId": "node/3804040741",
+      "center": {
+        "lat": 60.4054096,
+        "lng": 25.6297606
+      },
+      "distanceBetweenOriginalStopsM": 80,
+      "originalStops": [
+        {
+          "id": "node/3804040741",
+          "name": "Kärrilä E",
+          "lat": 60.405052,
+          "lng": 25.6296841
+        },
+        {
+          "id": "node/3804040742",
+          "name": "Kärrilä P",
+          "lat": 60.4057673,
+          "lng": 25.629837
+        }
+      ]
+    },
+    {
+      "mergedName": "Caloniuksenkatu",
+      "mergedId": "node/4567458358",
+      "center": {
+        "lat": 60.3972594,
+        "lng": 25.6247403
+      },
+      "distanceBetweenOriginalStopsM": 95,
+      "originalStops": [
+        {
+          "id": "node/4567458358",
+          "name": "Caloniuksenkatu E",
+          "lat": 60.3969009,
+          "lng": 25.6242652
+        },
+        {
+          "id": "node/4567458359",
+          "name": "Caloniuksenkatu P",
+          "lat": 60.397618,
+          "lng": 25.6252155
+        }
+      ]
+    },
+    {
+      "mergedName": "Tapani Löfvingin katu",
+      "mergedId": "node/4756558777",
+      "center": {
+        "lat": 60.4036277,
+        "lng": 25.6687724
+      },
+      "distanceBetweenOriginalStopsM": 75,
+      "originalStops": [
+        {
+          "id": "node/4756558777",
+          "name": "Tapani Löfvingin katu E",
+          "lat": 60.4033066,
+          "lng": 25.6689824
+        },
+        {
+          "id": "node/4756558778",
+          "name": "Tapani Löfvingin katu P",
+          "lat": 60.4039489,
+          "lng": 25.6685623
+        }
+      ]
+    },
+    {
+      "mergedName": "Rajakuja",
+      "mergedId": "node/4756559308",
+      "center": {
+        "lat": 60.4019015,
+        "lng": 25.709248
+      },
+      "distanceBetweenOriginalStopsM": 32,
+      "originalStops": [
+        {
+          "id": "node/4756559308",
+          "name": "Rajakuja L",
+          "lat": 60.4019268,
+          "lng": 25.7089621
+        },
+        {
+          "id": "node/4756559309",
+          "name": "Rajakuja I",
+          "lat": 60.4018763,
+          "lng": 25.709534
+        }
+      ]
+    },
+    {
+      "mergedName": "Mäntymäentie",
+      "mergedId": "node/5026415994",
+      "center": {
+        "lat": 60.3671992,
+        "lng": 25.6188548
+      },
+      "distanceBetweenOriginalStopsM": 58,
+      "originalStops": [
+        {
+          "id": "node/5026415994",
+          "name": "Mäntymäentie P",
+          "lat": 60.3674369,
+          "lng": 25.6186295
+        },
+        {
+          "id": "node/6241412784",
+          "name": "Mäntymäentie E",
+          "lat": 60.3669615,
+          "lng": 25.6190802
+        }
+      ]
+    },
+    {
+      "mergedName": "Riistatie",
+      "mergedId": "node/6241410353",
+      "center": {
+        "lat": 60.3846032,
+        "lng": 25.7012443
+      },
+      "distanceBetweenOriginalStopsM": 93,
+      "originalStops": [
+        {
+          "id": "node/6241410353",
+          "name": "Riistatie P",
+          "lat": 60.3847142,
+          "lng": 25.702056
+        },
+        {
+          "id": "node/6241410355",
+          "name": "Riistatie E",
+          "lat": 60.3844922,
+          "lng": 25.7004326
+        }
+      ]
+    },
+    {
+      "mergedName": "Lyhdetie",
+      "mergedId": "node/6241410354",
+      "center": {
+        "lat": 60.384703,
+        "lng": 25.7078614
+      },
+      "distanceBetweenOriginalStopsM": 78,
+      "originalStops": [
+        {
+          "id": "node/6241410354",
+          "name": "Lyhdetie P",
+          "lat": 60.3850453,
+          "lng": 25.7077006
+        },
+        {
+          "id": "node/6241410356",
+          "name": "Lyhdetie E",
+          "lat": 60.3843608,
+          "lng": 25.7080222
+        }
+      ]
+    },
+    {
+      "mergedName": "Kaskitie",
+      "mergedId": "node/6241410357",
+      "center": {
+        "lat": 60.3825825,
+        "lng": 25.7098781
+      },
+      "distanceBetweenOriginalStopsM": 63,
+      "originalStops": [
+        {
+          "id": "node/6241410357",
+          "name": "Kaskitie P",
+          "lat": 60.3828594,
+          "lng": 25.7097725
+        },
+        {
+          "id": "node/6241410358",
+          "name": "Kaskitie E",
+          "lat": 60.3823056,
+          "lng": 25.7099836
+        }
+      ]
+    },
+    {
+      "mergedName": "Porvoon sairaala",
+      "mergedId": "node/6241410360",
+      "center": {
+        "lat": 60.3759689,
+        "lng": 25.6979579
+      },
+      "distanceBetweenOriginalStopsM": 35,
+      "originalStops": [
+        {
+          "id": "node/6241410360",
+          "name": "Porvoon sairaala E",
+          "lat": 60.3759481,
+          "lng": 25.6976462
+        },
+        {
+          "id": "node/6241410361",
+          "name": "Porvoon sairaala P",
+          "lat": 60.3759897,
+          "lng": 25.6982696
+        }
+      ]
+    },
+    {
+      "mergedName": "Kivikkokuja",
+      "mergedId": "node/6241410364",
+      "center": {
+        "lat": 60.3696901,
+        "lng": 25.710931
+      },
+      "distanceBetweenOriginalStopsM": 84,
+      "originalStops": [
+        {
+          "id": "node/6241410364",
+          "name": "Kivikkokuja P",
+          "lat": 60.3700486,
+          "lng": 25.7106801
+        },
+        {
+          "id": "node/6241410365",
+          "name": "Kivikkokuja E",
+          "lat": 60.3693317,
+          "lng": 25.7111819
+        }
+      ]
+    },
+    {
+      "mergedName": "Yrittäjänkatu",
+      "mergedId": "node/6241411303",
+      "center": {
+        "lat": 60.3988427,
+        "lng": 25.6962044
+      },
+      "distanceBetweenOriginalStopsM": 17,
+      "originalStops": [
+        {
+          "id": "node/6241411303",
+          "name": "Yrittäjänkatu E",
+          "lat": 60.3988604,
+          "lng": 25.6960523
+        },
+        {
+          "id": "node/6241411304",
+          "name": "Yrittäjänkatu P",
+          "lat": 60.398825,
+          "lng": 25.6963564
+        }
+      ]
+    },
+    {
+      "mergedName": "Puomitie",
+      "mergedId": "node/6241411305",
+      "center": {
+        "lat": 60.3951393,
+        "lng": 25.6997745
+      },
+      "distanceBetweenOriginalStopsM": 50,
+      "originalStops": [
+        {
+          "id": "node/6241411305",
+          "name": "Puomitie P",
+          "lat": 60.3953642,
+          "lng": 25.6997462
+        },
+        {
+          "id": "node/6241411306",
+          "name": "Puomitie E",
+          "lat": 60.3949144,
+          "lng": 25.6998028
+        }
+      ]
+    },
+    {
+      "mergedName": "Asentajantie",
+      "mergedId": "node/6241411310",
+      "center": {
+        "lat": 60.4024341,
+        "lng": 25.6900638
+      },
+      "distanceBetweenOriginalStopsM": 12,
+      "originalStops": [
+        {
+          "id": "node/6241411310",
+          "name": "Asentajantie P",
+          "lat": 60.4024795,
+          "lng": 25.690129
+        },
+        {
+          "id": "node/6241411311",
+          "name": "Asentajantie E",
+          "lat": 60.4023888,
+          "lng": 25.6899986
+        }
+      ]
+    },
+    {
+      "mergedName": "Kirjasto",
+      "mergedId": "node/6241411316",
+      "center": {
+        "lat": 60.3959301,
+        "lng": 25.6685042
+      },
+      "distanceBetweenOriginalStopsM": 63,
+      "originalStops": [
+        {
+          "id": "node/6241411316",
+          "name": "Kirjasto I",
+          "lat": 60.3957533,
+          "lng": 25.6680606
+        },
+        {
+          "id": "node/6241413680",
+          "name": "Kirjasto L",
+          "lat": 60.396107,
+          "lng": 25.6689477
+        }
+      ]
+    },
+    {
+      "mergedName": "Ampumaradantie",
+      "mergedId": "node/6241411358",
+      "center": {
+        "lat": 60.4094011,
+        "lng": 25.6960575
+      },
+      "distanceBetweenOriginalStopsM": 93,
+      "originalStops": [
+        {
+          "id": "node/6241411358",
+          "name": "Ampumaradantie I",
+          "lat": 60.4097141,
+          "lng": 25.6966259
+        },
+        {
+          "id": "node/6241411359",
+          "name": "Ampumaradantie L",
+          "lat": 60.4090881,
+          "lng": 25.6954892
+        }
+      ]
+    },
+    {
+      "mergedName": "Jänispolku",
+      "mergedId": "node/6241411361",
+      "center": {
+        "lat": 60.4010473,
+        "lng": 25.6960343
+      },
+      "distanceBetweenOriginalStopsM": 36,
+      "originalStops": [
+        {
+          "id": "node/6241411361",
+          "name": "Jänispolku E",
+          "lat": 60.4011951,
+          "lng": 25.6961681
+        },
+        {
+          "id": "node/6241413679",
+          "name": "Jänispolku P",
+          "lat": 60.4008996,
+          "lng": 25.6959005
+        }
+      ]
+    },
+    {
+      "mergedName": "Omenatarhantie",
+      "mergedId": "node/6241411362",
+      "center": {
+        "lat": 60.401167,
+        "lng": 25.7041289
+      },
+      "distanceBetweenOriginalStopsM": 68,
+      "originalStops": [
+        {
+          "id": "node/6241411362",
+          "name": "Omenatarhantie L",
+          "lat": 60.4012244,
+          "lng": 25.7035254
+        },
+        {
+          "id": "node/6241411363",
+          "name": "Omenatarhantie I",
+          "lat": 60.4011096,
+          "lng": 25.7047323
+        }
+      ]
+    },
+    {
+      "mergedName": "Pellavapolku",
+      "mergedId": "node/6241412779",
+      "center": {
+        "lat": 60.3820257,
+        "lng": 25.6149812
+      },
+      "distanceBetweenOriginalStopsM": 62,
+      "originalStops": [
+        {
+          "id": "node/6241412779",
+          "name": "Pellavapolku P",
+          "lat": 60.3822092,
+          "lng": 25.6154021
+        },
+        {
+          "id": "node/6241412781",
+          "name": "Pellavapolku E",
+          "lat": 60.3818421,
+          "lng": 25.6145604
+        }
+      ]
+    },
+    {
+      "mergedName": "Rukkitie",
+      "mergedId": "node/6241412780",
+      "center": {
+        "lat": 60.3821675,
+        "lng": 25.6182715
+      },
+      "distanceBetweenOriginalStopsM": 31,
+      "originalStops": [
+        {
+          "id": "node/6241412780",
+          "name": "Rukkitie E",
+          "lat": 60.3822079,
+          "lng": 25.6180052
+        },
+        {
+          "id": "node/6241413611",
+          "name": "Rukkitie P",
+          "lat": 60.3821271,
+          "lng": 25.6185379
+        }
+      ]
+    },
+    {
+      "mergedName": "Eestinmäen päiväkoti",
+      "mergedId": "node/6241412782",
+      "center": {
+        "lat": 60.3798922,
+        "lng": 25.6124105
+      },
+      "distanceBetweenOriginalStopsM": 10,
+      "originalStops": [
+        {
+          "id": "node/6241412782",
+          "name": "Eestinmäen päiväkoti P",
+          "lat": 60.3798551,
+          "lng": 25.612456
+        },
+        {
+          "id": "node/6241412783",
+          "name": "Eestinmäen päiväkoti E",
+          "lat": 60.3799292,
+          "lng": 25.6123651
+        }
+      ]
+    },
+    {
+      "mergedName": "Uutela",
+      "mergedId": "node/6241413585",
+      "center": {
+        "lat": 60.3597733,
+        "lng": 25.6147899
+      },
+      "distanceBetweenOriginalStopsM": 64,
+      "originalStops": [
+        {
+          "id": "node/6241413585",
+          "name": "Uutela P",
+          "lat": 60.3600029,
+          "lng": 25.61444
+        },
+        {
+          "id": "node/6241413586",
+          "name": "Uutela E",
+          "lat": 60.3595436,
+          "lng": 25.6151399
+        }
+      ]
+    },
+    {
+      "mergedName": "Luolatie",
+      "mergedId": "node/6241413591",
+      "center": {
+        "lat": 60.3600668,
+        "lng": 25.6208213
+      },
+      "distanceBetweenOriginalStopsM": 45,
+      "originalStops": [
+        {
+          "id": "node/6241413591",
+          "name": "Luolatie P",
+          "lat": 60.3601619,
+          "lng": 25.6211818
+        },
+        {
+          "id": "node/6241413593",
+          "name": "Luolatie E",
+          "lat": 60.3599718,
+          "lng": 25.6204608
+        }
+      ]
+    },
+    {
+      "mergedName": "Keskusaukio",
+      "mergedId": "node/6241413594",
+      "center": {
+        "lat": 60.3747161,
+        "lng": 25.6296525
+      },
+      "distanceBetweenOriginalStopsM": 20,
+      "originalStops": [
+        {
+          "id": "node/6241413594",
+          "name": "Keskusaukio E",
+          "lat": 60.3747981,
+          "lng": 25.6297168
+        },
+        {
+          "id": "node/6241413595",
+          "name": "Keskusaukio P",
+          "lat": 60.3746342,
+          "lng": 25.6295882
+        }
+      ]
+    },
+    {
+      "mergedName": "Nordbontie",
+      "mergedId": "node/6241413609",
+      "center": {
+        "lat": 60.3831568,
+        "lng": 25.6226893
+      },
+      "distanceBetweenOriginalStopsM": 67,
+      "originalStops": [
+        {
+          "id": "node/6241413609",
+          "name": "Nordbontie I",
+          "lat": 60.3833382,
+          "lng": 25.6231754
+        },
+        {
+          "id": "node/6241413610",
+          "name": "Nordbontie L",
+          "lat": 60.3829755,
+          "lng": 25.6222032
+        }
+      ]
+    },
+    {
+      "mergedName": "Careeria",
+      "mergedId": "node/6241413612",
+      "center": {
+        "lat": 60.3809029,
+        "lng": 25.6210797
+      },
+      "distanceBetweenOriginalStopsM": 38,
+      "originalStops": [
+        {
+          "id": "node/6241413612",
+          "name": "Careeria E",
+          "lat": 60.380973,
+          "lng": 25.6207675
+        },
+        {
+          "id": "node/6241413613",
+          "name": "Careeria P",
+          "lat": 60.3808328,
+          "lng": 25.621392
+        }
+      ]
+    },
+    {
+      "mergedName": "Kajavatie",
+      "mergedId": "node/6241413617",
+      "center": {
+        "lat": 60.3855904,
+        "lng": 25.6912948
+      },
+      "distanceBetweenOriginalStopsM": 52,
+      "originalStops": [
+        {
+          "id": "node/6241413617",
+          "name": "Kajavatie E",
+          "lat": 60.3853628,
+          "lng": 25.6913927
+        },
+        {
+          "id": "node/12421045585",
+          "name": "Kajavatie P",
+          "lat": 60.3858179,
+          "lng": 25.691197
+        }
+      ]
+    },
+    {
+      "mergedName": "Sorsatie",
+      "mergedId": "node/6241413620",
+      "center": {
+        "lat": 60.3881416,
+        "lng": 25.6877494
+      },
+      "distanceBetweenOriginalStopsM": 65,
+      "originalStops": [
+        {
+          "id": "node/6241413620",
+          "name": "Sorsatie E",
+          "lat": 60.387865,
+          "lng": 25.6879311
+        },
+        {
+          "id": "node/12421045581",
+          "name": "Sorsatie P",
+          "lat": 60.3884183,
+          "lng": 25.6875677
+        }
+      ]
+    },
+    {
+      "mergedName": "Viljandinaukio",
+      "mergedId": "node/6241413621",
+      "center": {
+        "lat": 60.3903145,
+        "lng": 25.6856358
+      },
+      "distanceBetweenOriginalStopsM": 26,
+      "originalStops": [
+        {
+          "id": "node/6241413621",
+          "name": "Viljandinaukio E",
+          "lat": 60.3903327,
+          "lng": 25.6854016
+        },
+        {
+          "id": "node/12421045580",
+          "name": "Viljandinaukio P",
+          "lat": 60.3902964,
+          "lng": 25.68587
+        }
+      ]
+    },
+    {
+      "mergedName": "Keskuskoulu",
+      "mergedId": "node/6241413624",
+      "center": {
+        "lat": 60.3926723,
+        "lng": 25.6727796
+      },
+      "distanceBetweenOriginalStopsM": 82,
+      "originalStops": [
+        {
+          "id": "node/6241413624",
+          "name": "Keskuskoulu P",
+          "lat": 60.3927511,
+          "lng": 25.6735042
+        },
+        {
+          "id": "node/6241413625",
+          "name": "Keskuskoulu E",
+          "lat": 60.3925934,
+          "lng": 25.6720549
+        }
+      ]
+    },
+    {
+      "mergedName": "Bergsta",
+      "mergedId": "node/6241413632",
+      "center": {
+        "lat": 60.4144233,
+        "lng": 25.6357419
+      },
+      "distanceBetweenOriginalStopsM": 92,
+      "originalStops": [
+        {
+          "id": "node/6241413632",
+          "name": "Bergsta P",
+          "lat": 60.414478,
+          "lng": 25.634912
+        },
+        {
+          "id": "node/6241413633",
+          "name": "Bergsta E",
+          "lat": 60.4143686,
+          "lng": 25.6365717
+        }
+      ]
+    },
+    {
+      "mergedName": "Magnusborg",
+      "mergedId": "node/6241413634",
+      "center": {
+        "lat": 60.4138112,
+        "lng": 25.6427805
+      },
+      "distanceBetweenOriginalStopsM": 39,
+      "originalStops": [
+        {
+          "id": "node/6241413634",
+          "name": "Magnusborg P",
+          "lat": 60.4139292,
+          "lng": 25.6425122
+        },
+        {
+          "id": "node/6241413635",
+          "name": "Magnusborg E",
+          "lat": 60.4136933,
+          "lng": 25.6430489
+        }
+      ]
+    },
+    {
+      "mergedName": "Lakkapolku",
+      "mergedId": "node/6241413636",
+      "center": {
+        "lat": 60.4107158,
+        "lng": 25.6486473
+      },
+      "distanceBetweenOriginalStopsM": 71,
+      "originalStops": [
+        {
+          "id": "node/6241413636",
+          "name": "Lakkapolku L",
+          "lat": 60.4108502,
+          "lng": 25.6480653
+        },
+        {
+          "id": "node/6241413637",
+          "name": "Lakkapolku I",
+          "lat": 60.4105814,
+          "lng": 25.6492294
+        }
+      ]
+    },
+    {
+      "mergedName": "Karpalopolku",
+      "mergedId": "node/6241413639",
+      "center": {
+        "lat": 60.4098025,
+        "lng": 25.6530284
+      },
+      "distanceBetweenOriginalStopsM": 60,
+      "originalStops": [
+        {
+          "id": "node/6241413639",
+          "name": "Karpalopolku L",
+          "lat": 60.4098923,
+          "lng": 25.652512
+        },
+        {
+          "id": "node/6241413640",
+          "name": "Karpalopolku I",
+          "lat": 60.4097127,
+          "lng": 25.6535448
+        }
+      ]
+    },
+    {
+      "mergedName": "Simolinintie",
+      "mergedId": "node/6241413644",
+      "center": {
+        "lat": 60.4016519,
+        "lng": 25.637057
+      },
+      "distanceBetweenOriginalStopsM": 77,
+      "originalStops": [
+        {
+          "id": "node/6241413644",
+          "name": "Simolinintie E",
+          "lat": 60.4017597,
+          "lng": 25.6363927
+        },
+        {
+          "id": "node/6241413645",
+          "name": "Simolinintie P",
+          "lat": 60.4015441,
+          "lng": 25.6377214
+        }
+      ]
+    },
+    {
+      "mergedName": "Rautatieasema",
+      "mergedId": "node/6241413647",
+      "center": {
+        "lat": 60.3963497,
+        "lng": 25.647987
+      },
+      "distanceBetweenOriginalStopsM": 48,
+      "originalStops": [
+        {
+          "id": "node/6241413647",
+          "name": "Rautatieasema L",
+          "lat": 60.3964718,
+          "lng": 25.6476297
+        },
+        {
+          "id": "node/6241413648",
+          "name": "Rautatieasema I",
+          "lat": 60.3962276,
+          "lng": 25.6483443
+        }
+      ]
+    },
+    {
+      "mergedName": "Katajamäki",
+      "mergedId": "node/6241413651",
+      "center": {
+        "lat": 60.3932293,
+        "lng": 25.6439502
+      },
+      "distanceBetweenOriginalStopsM": 39,
+      "originalStops": [
+        {
+          "id": "node/6241413651",
+          "name": "Katajamäki P",
+          "lat": 60.3932952,
+          "lng": 25.6442757
+        },
+        {
+          "id": "node/6241413652",
+          "name": "Katajamäki E",
+          "lat": 60.3931635,
+          "lng": 25.6436247
+        }
+      ]
+    },
+    {
+      "mergedName": "Kukantie",
+      "mergedId": "node/6241413662",
+      "center": {
+        "lat": 60.411283,
+        "lng": 25.6765075
+      },
+      "distanceBetweenOriginalStopsM": 40,
+      "originalStops": [
+        {
+          "id": "node/6241413662",
+          "name": "Kukantie E",
+          "lat": 60.4114521,
+          "lng": 25.6766401
+        },
+        {
+          "id": "node/6241413663",
+          "name": "Kukantie P",
+          "lat": 60.4111138,
+          "lng": 25.6763749
+        }
+      ]
+    },
+    {
+      "mergedName": "Huhtisen koulu",
+      "mergedId": "node/6241413664",
+      "center": {
+        "lat": 60.4096652,
+        "lng": 25.6645544
+      },
+      "distanceBetweenOriginalStopsM": 17,
+      "originalStops": [
+        {
+          "id": "node/6241413664",
+          "name": "Huhtisen koulu I",
+          "lat": 60.4096107,
+          "lng": 25.6646585
+        },
+        {
+          "id": "node/6241413665",
+          "name": "Huhtisen koulu L",
+          "lat": 60.4097197,
+          "lng": 25.6644503
+        }
+      ]
+    },
+    {
+      "mergedName": "Hirvipolku",
+      "mergedId": "node/6241413666",
+      "center": {
+        "lat": 60.4092809,
+        "lng": 25.6710559
+      },
+      "distanceBetweenOriginalStopsM": 14,
+      "originalStops": [
+        {
+          "id": "node/6241413666",
+          "name": "Hirvipolku E",
+          "lat": 60.4093446,
+          "lng": 25.6710688
+        },
+        {
+          "id": "node/6241413667",
+          "name": "Hirvipolku P",
+          "lat": 60.4092173,
+          "lng": 25.6710431
+        }
+      ]
+    },
+    {
+      "mergedName": "Linnunrata",
+      "mergedId": "node/6241413668",
+      "center": {
+        "lat": 60.4089806,
+        "lng": 25.66741
+      },
+      "distanceBetweenOriginalStopsM": 73,
+      "originalStops": [
+        {
+          "id": "node/6241413668",
+          "name": "Linnunrata P",
+          "lat": 60.4091287,
+          "lng": 25.6668143
+        },
+        {
+          "id": "node/6241413670",
+          "name": "Linnunrata E",
+          "lat": 60.4088325,
+          "lng": 25.6680057
+        }
+      ]
+    },
+    {
+      "mergedName": "Jernböle",
+      "mergedId": "node/6241413671",
+      "center": {
+        "lat": 60.4086025,
+        "lng": 25.6580876
+      },
+      "distanceBetweenOriginalStopsM": 73,
+      "originalStops": [
+        {
+          "id": "node/6241413671",
+          "name": "Jernböle P",
+          "lat": 60.4088928,
+          "lng": 25.6577677
+        },
+        {
+          "id": "node/6241413672",
+          "name": "Jernböle E",
+          "lat": 60.4083122,
+          "lng": 25.6584074
+        }
+      ]
+    },
+    {
+      "mergedName": "Linjatie",
+      "mergedId": "node/6241413673",
+      "center": {
+        "lat": 60.407055,
+        "lng": 25.6605041
+      },
+      "distanceBetweenOriginalStopsM": 66,
+      "originalStops": [
+        {
+          "id": "node/6241413673",
+          "name": "Linjatie L",
+          "lat": 60.4073302,
+          "lng": 25.6602893
+        },
+        {
+          "id": "node/6241413674",
+          "name": "Linjatie I",
+          "lat": 60.4067799,
+          "lng": 25.6607189
+        }
+      ]
+    },
+    {
+      "mergedName": "Kirjaltajantie",
+      "mergedId": "node/6241413675",
+      "center": {
+        "lat": 60.4057358,
+        "lng": 25.6825329
+      },
+      "distanceBetweenOriginalStopsM": 27,
+      "originalStops": [
+        {
+          "id": "node/6241413675",
+          "name": "Kirjaltajantie P",
+          "lat": 60.4058542,
+          "lng": 25.6824775
+        },
+        {
+          "id": "node/6241413676",
+          "name": "Kirjaltajantie E",
+          "lat": 60.4056173,
+          "lng": 25.6825882
+        }
+      ]
+    },
+    {
+      "mergedName": "Työpajatie",
+      "mergedId": "node/6241413677",
+      "center": {
+        "lat": 60.4037953,
+        "lng": 25.6858501
+      },
+      "distanceBetweenOriginalStopsM": 12,
+      "originalStops": [
+        {
+          "id": "node/6241413677",
+          "name": "Työpajatie P",
+          "lat": 60.4038453,
+          "lng": 25.6858974
+        },
+        {
+          "id": "node/6241413678",
+          "name": "Työpajatie E",
+          "lat": 60.4037454,
+          "lng": 25.6858028
+        }
+      ]
+    },
+    {
+      "mergedName": "Lehtihamarin puisto",
+      "mergedId": "node/8507279203",
+      "center": {
+        "lat": 60.3640047,
+        "lng": 25.6269224
+      },
+      "distanceBetweenOriginalStopsM": 73,
+      "originalStops": [
+        {
+          "id": "node/8507279203",
+          "name": "Lehtihamarin puisto L",
+          "lat": 60.3641993,
+          "lng": 25.6263874
+        },
+        {
+          "id": "node/12409974296",
+          "name": "Lehtihamarin puisto I",
+          "lat": 60.3638101,
+          "lng": 25.6274573
+        }
+      ]
+    },
+    {
+      "mergedName": "Toukovuoren päiväkoti",
+      "mergedId": "node/8635223538",
+      "center": {
+        "lat": 60.3792085,
+        "lng": 25.7013502
+      },
+      "distanceBetweenOriginalStopsM": 56,
+      "originalStops": [
+        {
+          "id": "node/8635223538",
+          "name": "Toukovuoren päiväkoti L",
+          "lat": 60.3791929,
+          "lng": 25.7008428
+        },
+        {
+          "id": "node/9370062516",
+          "name": "Toukovuoren päiväkoti I",
+          "lat": 60.379224,
+          "lng": 25.7018576
+        }
+      ]
+    },
+    {
+      "mergedName": "Kuningattarentie",
+      "mergedId": "node/8678821183",
+      "center": {
+        "lat": 60.400803,
+        "lng": 25.6646057
+      },
+      "distanceBetweenOriginalStopsM": 61,
+      "originalStops": [
+        {
+          "id": "node/8678821183",
+          "name": "Kuningattarentie E",
+          "lat": 60.4006244,
+          "lng": 25.6641861
+        },
+        {
+          "id": "node/11987648234",
+          "name": "Kuningattarentie P",
+          "lat": 60.4009816,
+          "lng": 25.6650254
+        }
+      ]
+    },
+    {
+      "mergedName": "Tarkmansintie",
+      "mergedId": "node/9370072617",
+      "center": {
+        "lat": 60.3775141,
+        "lng": 25.7045556
+      },
+      "distanceBetweenOriginalStopsM": 51,
+      "originalStops": [
+        {
+          "id": "node/9370072617",
+          "name": "Tarkmansintie L",
+          "lat": 60.3777062,
+          "lng": 25.7043049
+        },
+        {
+          "id": "node/9370072618",
+          "name": "Tarkmansintie I",
+          "lat": 60.377322,
+          "lng": 25.7048062
+        }
+      ]
+    },
+    {
+      "mergedName": "Aurinkomäentie",
+      "mergedId": "node/9370072619",
+      "center": {
+        "lat": 60.3776377,
+        "lng": 25.7081979
+      },
+      "distanceBetweenOriginalStopsM": 26,
+      "originalStops": [
+        {
+          "id": "node/9370072619",
+          "name": "Aurinkomäentie E",
+          "lat": 60.3775811,
+          "lng": 25.7079888
+        },
+        {
+          "id": "node/9370072620",
+          "name": "Aurinkomäentie P",
+          "lat": 60.3776943,
+          "lng": 25.7084071
+        }
+      ]
+    },
+    {
+      "mergedName": "Touhula",
+      "mergedId": "node/11987648232",
+      "center": {
+        "lat": 60.4018047,
+        "lng": 25.6615575
+      },
+      "distanceBetweenOriginalStopsM": 13,
+      "originalStops": [
+        {
+          "id": "node/11987648232",
+          "name": "Touhula I",
+          "lat": 60.4018039,
+          "lng": 25.6616731
+        },
+        {
+          "id": "node/11987648233",
+          "name": "Touhula L",
+          "lat": 60.4018056,
+          "lng": 25.6614418
+        }
+      ]
+    },
+    {
+      "mergedName": "Kvarnbackens skola",
+      "mergedId": "node/11987648248",
+      "center": {
+        "lat": 60.3978299,
+        "lng": 25.6695869
+      },
+      "distanceBetweenOriginalStopsM": 16,
+      "originalStops": [
+        {
+          "id": "node/11987648248",
+          "name": "Kvarnbackens skola P",
+          "lat": 60.3979017,
+          "lng": 25.6695544
+        },
+        {
+          "id": "node/11987648249",
+          "name": "Kvarnbackens skola E",
+          "lat": 60.397758,
+          "lng": 25.6696195
+        }
+      ]
+    },
+    {
+      "mergedName": "Uimahalli",
+      "mergedId": "node/12427052982",
+      "center": {
+        "lat": 60.3888778,
+        "lng": 25.6743755
+      },
+      "distanceBetweenOriginalStopsM": 9,
+      "originalStops": [
+        {
+          "id": "node/12427052982",
+          "name": "Uimahalli I",
+          "lat": 60.3888428,
+          "lng": 25.67441
+        },
+        {
+          "id": "node/12427052983",
+          "name": "Uimahalli L",
+          "lat": 60.3889128,
+          "lng": 25.674341
+        }
+      ]
+    },
+    {
+      "mergedName": "Linnankoskenkatu",
+      "mergedId": "node/12730314195",
+      "center": {
+        "lat": 60.3896438,
+        "lng": 25.672751
+      },
+      "distanceBetweenOriginalStopsM": 10,
+      "originalStops": [
+        {
+          "id": "node/12730314195",
+          "name": "Linnankoskenkatu P",
+          "lat": 60.3896655,
+          "lng": 25.6728299
+        },
+        {
+          "id": "node/12730314196",
+          "name": "Linnankoskenkatu E",
+          "lat": 60.3896221,
+          "lng": 25.6726721
+        }
+      ]
+    }
+  ]
+}
