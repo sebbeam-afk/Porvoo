@@ -90,12 +90,6 @@
       "lng": 25.60331935
     },
     {
-      "id": "node/3620589868",
-      "name": "Mestarintie",
-      "lat": 60.4013383,
-      "lng": 25.67564965
-    },
-    {
       "id": "node/438604793",
       "name": "Näsi",
       "lat": 60.39052665,
@@ -124,12 +118,6 @@
       "name": "Satakielentie",
       "lat": 60.382366899999994,
       "lng": 25.6366089
-    },
-    {
-      "id": "node/3627238692",
-      "name": "Sibeliuksenbulevardi 22",
-      "lat": 60.395885199999995,
-      "lng": 25.67592355
     },
     {
       "id": "node/6241411313",
@@ -178,18 +166,6 @@
       "name": "Vuorenpeikontie",
       "lat": 60.3615064,
       "lng": 25.6233107
-    },
-    {
-      "id": "node/411733190",
-      "name": "Jyvätie E",
-      "lat": 60.3653355,
-      "lng": 25.6255852
-    },
-    {
-      "id": "node/411733191",
-      "name": "Laaksonkaari I",
-      "lat": 60.3624813,
-      "lng": 25.6345971
     },
     {
       "id": "node/411733192",
@@ -258,12 +234,6 @@
       "lng": 25.7054345
     },
     {
-      "id": "node/431902671",
-      "name": "Valhallantie",
-      "lat": 60.3942088,
-      "lng": 25.7027998
-    },
-    {
       "id": "node/431914379",
       "name": "Viikinkitie",
       "lat": 60.3925677,
@@ -294,12 +264,6 @@
       "lng": 25.6309591
     },
     {
-      "id": "node/438483631",
-      "name": "Gammelbacka",
-      "lat": 60.3753442,
-      "lng": 25.6315106
-    },
-    {
       "id": "node/438483661",
       "name": "Viertokuja",
       "lat": 60.3758522,
@@ -318,22 +282,10 @@
       "lng": 25.6394116
     },
     {
-      "id": "node/438604784",
-      "name": "Strömborgska skolan",
-      "lat": 60.3882378,
-      "lng": 25.6416992
-    },
-    {
       "id": "node/438604788",
       "name": "Näsintie",
       "lat": 60.3896498,
       "lng": 25.6447661
-    },
-    {
-      "id": "node/438604791",
-      "name": "Hautausmaa",
-      "lat": 60.3911712,
-      "lng": 25.6480505
     },
     {
       "id": "node/438604801",
@@ -468,12 +420,6 @@
       "lng": 25.709248
     },
     {
-      "id": "node/6241410353",
-      "name": "Riistatie",
-      "lat": 60.3846032,
-      "lng": 25.7012443
-    },
-    {
       "id": "node/6241410354",
       "name": "Lyhdetie",
       "lat": 60.384703,
@@ -528,18 +474,6 @@
       "lng": 25.6900638
     },
     {
-      "id": "node/6241411315",
-      "name": "Alppiruusupuisto",
-      "lat": 60.3977358,
-      "lng": 25.6761723
-    },
-    {
-      "id": "node/6241411316",
-      "name": "Kirjasto",
-      "lat": 60.3959301,
-      "lng": 25.6685042
-    },
-    {
       "id": "node/6241411358",
       "name": "Ampumaradantie",
       "lat": 60.4094011,
@@ -570,22 +504,10 @@
       "lng": 25.6182715
     },
     {
-      "id": "node/6241412782",
-      "name": "Eestinmäen päiväkoti",
-      "lat": 60.3798922,
-      "lng": 25.6124105
-    },
-    {
       "id": "node/6241413585",
       "name": "Uutela",
       "lat": 60.3597733,
       "lng": 25.6147899
-    },
-    {
-      "id": "node/6241413591",
-      "name": "Luolatie",
-      "lat": 60.3600668,
-      "lng": 25.6208213
     },
     {
       "id": "node/6241413592",
@@ -738,12 +660,6 @@
       "lng": 25.6858501
     },
     {
-      "id": "node/8507279203",
-      "name": "Lehtihamarin puisto",
-      "lat": 60.3640047,
-      "lng": 25.6269224
-    },
-    {
       "id": "node/8635223538",
       "name": "Toukovuoren päiväkoti",
       "lat": 60.3792085,
@@ -810,12 +726,6 @@
       "lng": 25.6806471
     },
     {
-      "id": "node/12730314195",
-      "name": "Linnankoskenkatu",
-      "lat": 60.3896438,
-      "lng": 25.672751
-    },
-    {
       "id": "node/1882884075",
       "name": "Hornhattulantie",
       "lat": 60.39037664999999,
@@ -826,12 +736,6 @@
       "name": "Jääkiekkotie",
       "lat": 60.38335835,
       "lng": 25.6452524
-    },
-    {
-      "id": "node/8504987327",
-      "name": "Sibeliuksenbulevardi",
-      "lat": 60.39383835,
-      "lng": 25.67785615
     }
   ],
   "includeDefaultStations": false,
