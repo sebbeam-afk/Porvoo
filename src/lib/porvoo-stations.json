@@ -30,6 +30,12 @@
   "useCustomStations": true,
   "customStations": [
     {
+      "id": "node/431335745",
+      "name": "Porvoon linja-autoasema",
+      "lat": 60.39313630909091,
+      "lng": 25.664186936363638
+    },
+    {
       "id": "node/6241413603",
       "name": "Aleksanterinkaari",
       "lat": 60.38729295,
@@ -280,12 +286,6 @@
       "name": "Pääskytien koulu",
       "lat": 60.3772657,
       "lng": 25.6393343
-    },
-    {
-      "id": "node/431335745",
-      "name": "Porvoo linja-autoasema",
-      "lat": 60.393379,
-      "lng": 25.6648837
     },
     {
       "id": "node/431338974",
@@ -594,12 +594,6 @@
       "lng": 25.709248
     },
     {
-      "id": "node/4838903972",
-      "name": "Porvoon linja-autoasema, laituri L",
-      "lat": 60.3932461,
-      "lng": 25.6648242
-    },
-    {
       "id": "node/5026415994",
       "name": "Mäntymäentie",
       "lat": 60.3671992,
@@ -610,18 +604,6 @@
       "name": "Hornhattulantie I",
       "lat": 60.3901389,
       "lng": 25.6250042
-    },
-    {
-      "id": "node/6142420276",
-      "name": "Porvoon linja-autoasema, laituri 8",
-      "lat": 60.3929753,
-      "lng": 25.663613
-    },
-    {
-      "id": "node/6191647953",
-      "name": "Porvoon linja-autoasema, laituri 1",
-      "lat": 60.3930704,
-      "lng": 25.6636562
     },
     {
       "id": "node/6241410353",
@@ -946,48 +928,6 @@
       "name": "Työpajatie",
       "lat": 60.4037953,
       "lng": 25.6858501
-    },
-    {
-      "id": "node/7684595535",
-      "name": "Porvoon linja-autoasema, laituri 7",
-      "lat": 60.3930187,
-      "lng": 25.6638086
-    },
-    {
-      "id": "node/7684595536",
-      "name": "Porvoon linja-autoasema, laituri 6",
-      "lat": 60.3930569,
-      "lng": 25.6639712
-    },
-    {
-      "id": "node/7684595537",
-      "name": "Porvoon linja-autoasema, laituri 5",
-      "lat": 60.3930901,
-      "lng": 25.6641443
-    },
-    {
-      "id": "node/7684595538",
-      "name": "Porvoon linja-autoasema, laituri 4",
-      "lat": 60.3931269,
-      "lng": 25.6643243
-    },
-    {
-      "id": "node/7684595539",
-      "name": "Porvoon linja-autoasema, laituri 2",
-      "lat": 60.3931467,
-      "lng": 25.6639947
-    },
-    {
-      "id": "node/7684595540",
-      "name": "Porvoon linja-autoasema, laituri 3",
-      "lat": 60.393223,
-      "lng": 25.6643398
-    },
-    {
-      "id": "node/7684595541",
-      "name": "Porvoon linja-autoasema, laituri N",
-      "lat": 60.3931663,
-      "lng": 25.6644963
     },
     {
       "id": "node/8504987327",
