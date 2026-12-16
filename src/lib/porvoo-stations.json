@@ -30,16 +30,160 @@
   "useCustomStations": true,
   "customStations": [
     {
+      "id": "node/6241413603",
+      "name": "Aleksanterinkaari",
+      "lat": 60.38729295,
+      "lng": 25.64893065
+    },
+    {
+      "id": "node/439788580",
+      "name": "Aleksanterinkatu 15",
+      "lat": 60.3916128,
+      "lng": 25.66812555
+    },
+    {
+      "id": "node/3578315211",
+      "name": "Eestinmäki",
+      "lat": 60.381595000000004,
+      "lng": 25.6198798
+    },
+    {
+      "id": "node/1883027936",
+      "name": "Hamari",
+      "lat": 60.372144500000005,
+      "lng": 25.6223706
+    },
+    {
+      "id": "node/6241413653",
+      "name": "Hornhattulantie, F. E. Sillanpään katu",
+      "lat": 60.393325950000005,
+      "lng": 25.62562515
+    },
+    {
+      "id": "node/6241413616",
+      "name": "Joonaanmäki",
+      "lat": 60.37931115,
+      "lng": 25.69243395
+    },
+    {
+      "id": "node/6241413605",
+      "name": "Kaakkoispolku",
+      "lat": 60.37365665,
+      "lng": 25.6412835
+    },
+    {
+      "id": "node/6241413641",
+      "name": "Kiiala",
+      "lat": 60.4098031,
+      "lng": 25.6320018
+    },
+    {
+      "id": "node/6241413614",
+      "name": "Krouvarintie",
+      "lat": 60.37891155,
+      "lng": 25.623498650000002
+    },
+    {
+      "id": "node/3613375109",
+      "name": "Lakkapolku",
+      "lat": 60.41449915,
+      "lng": 25.6748008
+    },
+    {
+      "id": "node/6241411312",
+      "name": "Loviisantie pika",
+      "lat": 60.402656050000004,
+      "lng": 25.6877127
+    },
+    {
+      "id": "node/6241413601",
+      "name": "Maistraatinkatu",
+      "lat": 60.3904685,
+      "lng": 25.652848900000002
+    },
+    {
+      "id": "node/2191555720",
+      "name": "Mansikkasuontie",
+      "lat": 60.3763366,
+      "lng": 25.60331935
+    },
+    {
+      "id": "node/3620589868",
+      "name": "Mestarintie",
+      "lat": 60.4013383,
+      "lng": 25.67564965
+    },
+    {
+      "id": "node/438604793",
+      "name": "Näsi",
+      "lat": 60.39052665,
+      "lng": 25.63875145
+    },
+    {
+      "id": "node/1883028269",
+      "name": "Näsi",
+      "lat": 60.3852852,
+      "lng": 25.648603299999998
+    },
+    {
+      "id": "node/1514425293",
+      "name": "Pienteollisuustie",
+      "lat": 60.373214950000005,
+      "lng": 25.5906373
+    },
+    {
+      "id": "node/6241411357",
+      "name": "Rita",
+      "lat": 60.4160628,
+      "lng": 25.7037061
+    },
+    {
+      "id": "node/6241413627",
+      "name": "Ruusupuisto",
+      "lat": 60.38885305,
+      "lng": 25.66830135
+    },
+    {
+      "id": "node/6241413602",
+      "name": "S-market Näsi",
+      "lat": 60.38762235,
+      "lng": 25.6507525
+    },
+    {
+      "id": "node/438604779",
+      "name": "Satakielentie",
+      "lat": 60.382366899999994,
+      "lng": 25.6366089
+    },
+    {
+      "id": "node/3627238692",
+      "name": "Sibeliuksenbulevardi 22",
+      "lat": 60.395885199999995,
+      "lng": 25.67592355
+    },
+    {
+      "id": "node/6241411313",
+      "name": "Veckjärventie 2",
+      "lat": 60.39947405,
+      "lng": 25.68842115
+    },
+    {
+      "id": "node/4756573899",
+      "name": "Viimatie",
+      "lat": 60.378220999999996,
+      "lng": 25.610235099999997
+    },
+    {
+      "id": "node/439793422",
+      "name": "Wittenberginkatu",
+      "lat": 60.3941194,
+      "lng": 25.678270249999997
+    },
+    {
       "id": "node/148574640",
       "name": "Katajamäentie P",
       "lat": 60.391501,
       "lng": 25.6393106
-    },
-    {
-      "id": "node/177369678",
-      "name": "Näsi P",
-      "lat": 60.385697,
-      "lng": 25.6492546
     },
     {
       "id": "node/177369681",
@@ -58,12 +202,6 @@
       "name": "Keinupolku P",
       "lat": 60.3711028,
       "lng": 25.626436
-    },
-    {
-      "id": "node/208185368",
-      "name": "Wittenberginkatu P",
-      "lat": 60.3944524,
-      "lng": 25.6794056
     },
     {
       "id": "node/411733171",
@@ -270,18 +408,6 @@
       "lng": 25.6399459
     },
     {
-      "id": "node/438604779",
-      "name": "Satakielentie E",
-      "lat": 60.3818558,
-      "lng": 25.6359771
-    },
-    {
-      "id": "node/438604781",
-      "name": "Satakielentie P",
-      "lat": 60.382878,
-      "lng": 25.6372407
-    },
-    {
       "id": "node/438604784",
       "name": "Strömborgska skolan",
       "lat": 60.3882378,
@@ -300,34 +426,10 @@
       "lng": 25.6480505
     },
     {
-      "id": "node/438604793",
-      "name": "Näsi I",
-      "lat": 60.3903893,
-      "lng": 25.639847
-    },
-    {
       "id": "node/438604801",
       "name": "Näsinmäentie",
       "lat": 60.3928774,
       "lng": 25.6551617
-    },
-    {
-      "id": "node/439788580",
-      "name": "Aleksanterinkatu 15 P",
-      "lat": 60.3915356,
-      "lng": 25.6681953
-    },
-    {
-      "id": "node/439793422",
-      "name": "Wittenberginkatu E",
-      "lat": 60.3937864,
-      "lng": 25.6771349
-    },
-    {
-      "id": "node/439793424",
-      "name": "Aleksanterinkatu 16 E",
-      "lat": 60.39169,
-      "lng": 25.6680558
     },
     {
       "id": "node/706114015",
@@ -346,30 +448,6 @@
       "name": "Sannaistenkatu",
       "lat": 60.398325,
       "lng": 25.6821212
-    },
-    {
-      "id": "node/1514425291",
-      "name": "Pienteollisuustie L",
-      "lat": 60.3731615,
-      "lng": 25.5896469
-    },
-    {
-      "id": "node/1514425293",
-      "name": "Pienteollisuustie I",
-      "lat": 60.3732684,
-      "lng": 25.5916277
-    },
-    {
-      "id": "node/1514425301",
-      "name": "Eestinmäki L",
-      "lat": 60.3812446,
-      "lng": 25.618975
-    },
-    {
-      "id": "node/1514470560",
-      "name": "Näsi L",
-      "lat": 60.390664,
-      "lng": 25.6376559
     },
     {
       "id": "node/1654996305",
@@ -420,18 +498,6 @@
       "lng": 25.6225186
     },
     {
-      "id": "node/1883027936",
-      "name": "Hamari E",
-      "lat": 60.3717944,
-      "lng": 25.6216823
-    },
-    {
-      "id": "node/1883027958",
-      "name": "Hamari P",
-      "lat": 60.3724946,
-      "lng": 25.6230589
-    },
-    {
       "id": "node/1883028050",
       "name": "Stenbockinkatu P",
       "lat": 60.376554,
@@ -456,36 +522,6 @@
       "lng": 25.6438105
     },
     {
-      "id": "node/1883028269",
-      "name": "Näsi E",
-      "lat": 60.3848734,
-      "lng": 25.647952
-    },
-    {
-      "id": "node/1884396695",
-      "name": "Aleksanterinkaari P",
-      "lat": 60.387767,
-      "lng": 25.6489479
-    },
-    {
-      "id": "node/1884396724",
-      "name": "S-market Näsi L",
-      "lat": 60.3878978,
-      "lng": 25.6515655
-    },
-    {
-      "id": "node/2191555720",
-      "name": "Mansikkasuontie",
-      "lat": 60.3761765,
-      "lng": 25.6024167
-    },
-    {
-      "id": "node/2191555745",
-      "name": "Mansikkasuontie",
-      "lat": 60.3764967,
-      "lng": 25.604222
-    },
-    {
       "id": "node/3561650917",
       "name": "Kampus I",
       "lat": 60.3876353,
@@ -496,30 +532,6 @@
       "name": "Taidetehdas",
       "lat": 60.389313,
       "lng": 25.6579785
-    },
-    {
-      "id": "node/3577333287",
-      "name": "Krouvarintie P",
-      "lat": 60.3793588,
-      "lng": 25.6233022
-    },
-    {
-      "id": "node/3578315211",
-      "name": "Eestinmäki I",
-      "lat": 60.3819454,
-      "lng": 25.6207846
-    },
-    {
-      "id": "node/3613375108",
-      "name": "Lakkapolku P",
-      "lat": 60.4149183,
-      "lng": 25.6742464
-    },
-    {
-      "id": "node/3613375109",
-      "name": "Lakkapolku E",
-      "lat": 60.41408,
-      "lng": 25.6753552
     },
     {
       "id": "node/3613375110",
@@ -534,18 +546,6 @@
       "lng": 25.6768785
     },
     {
-      "id": "node/3620589867",
-      "name": "Mestarintie P",
-      "lat": 60.4020744,
-      "lng": 25.6760288
-    },
-    {
-      "id": "node/3620589868",
-      "name": "Mestarintie E",
-      "lat": 60.4006022,
-      "lng": 25.6752705
-    },
-    {
       "id": "node/3620589869",
       "name": "Jakarinkatu",
       "lat": 60.3985828,
@@ -556,12 +556,6 @@
       "name": "Aurinkolaaksontie",
       "lat": 60.3810162,
       "lng": 25.7082209
-    },
-    {
-      "id": "node/3627238692",
-      "name": "Sibeliuksenbulevardi 22 E",
-      "lat": 60.3950937,
-      "lng": 25.6764166
     },
     {
       "id": "node/3793375546",
@@ -582,12 +576,6 @@
       "lng": 25.6247403
     },
     {
-      "id": "node/4750916093",
-      "name": "Loviisantie pika P",
-      "lat": 60.4033371,
-      "lng": 25.6887712
-    },
-    {
       "id": "node/4756558776",
       "name": "Käsityöläiskatu P",
       "lat": 60.401244,
@@ -604,18 +592,6 @@
       "name": "Rajakuja",
       "lat": 60.4019015,
       "lng": 25.709248
-    },
-    {
-      "id": "node/4756573898",
-      "name": "Viimatie L",
-      "lat": 60.377982,
-      "lng": 25.6090529
-    },
-    {
-      "id": "node/4756573899",
-      "name": "Viimatie I",
-      "lat": 60.37846,
-      "lng": 25.6114173
     },
     {
       "id": "node/4838903972",
@@ -708,24 +684,6 @@
       "lng": 25.6900638
     },
     {
-      "id": "node/6241411312",
-      "name": "Loviisantie pika E",
-      "lat": 60.401975,
-      "lng": 25.6866542
-    },
-    {
-      "id": "node/6241411313",
-      "name": "Veckjärventie 2 E",
-      "lat": 60.3999432,
-      "lng": 25.6892743
-    },
-    {
-      "id": "node/6241411314",
-      "name": "Veckjärventie 2 P",
-      "lat": 60.3990049,
-      "lng": 25.687568
-    },
-    {
       "id": "node/6241411315",
       "name": "Alppiruusupuisto",
       "lat": 60.3977358,
@@ -736,18 +694,6 @@
       "name": "Kirjasto",
       "lat": 60.3959301,
       "lng": 25.6685042
-    },
-    {
-      "id": "node/6241411356",
-      "name": "Rita P",
-      "lat": 60.4165235,
-      "lng": 25.7040782
-    },
-    {
-      "id": "node/6241411357",
-      "name": "Rita E",
-      "lat": 60.4156021,
-      "lng": 25.703334
     },
     {
       "id": "node/6241411358",
@@ -822,42 +768,6 @@
       "lng": 25.6267835
     },
     {
-      "id": "node/6241413600",
-      "name": "Maistraatinkatu P",
-      "lat": 60.3909565,
-      "lng": 25.6526643
-    },
-    {
-      "id": "node/6241413601",
-      "name": "Maistraatinkatu E",
-      "lat": 60.3899805,
-      "lng": 25.6530335
-    },
-    {
-      "id": "node/6241413602",
-      "name": "S-market Näsi I",
-      "lat": 60.3873469,
-      "lng": 25.6499395
-    },
-    {
-      "id": "node/6241413603",
-      "name": "Aleksanterinkaari E",
-      "lat": 60.3868189,
-      "lng": 25.6489134
-    },
-    {
-      "id": "node/6241413605",
-      "name": "Kaakkoispolku E",
-      "lat": 60.374236,
-      "lng": 25.6414454
-    },
-    {
-      "id": "node/6241413606",
-      "name": "Kaakkoispolku P",
-      "lat": 60.3730773,
-      "lng": 25.6411216
-    },
-    {
       "id": "node/6241413607",
       "name": "Tornipolku E",
       "lat": 60.3727548,
@@ -882,34 +792,16 @@
       "lng": 25.6210797
     },
     {
-      "id": "node/6241413614",
-      "name": "Krouvarintie E",
-      "lat": 60.3784643,
-      "lng": 25.6236951
-    },
-    {
       "id": "node/6241413615",
       "name": "Kevätkummun ostari P",
       "lat": 60.3875608,
       "lng": 25.6941688
     },
     {
-      "id": "node/6241413616",
-      "name": "Joonaanmäki E",
-      "lat": 60.3788479,
-      "lng": 25.692639
-    },
-    {
       "id": "node/6241413617",
       "name": "Kajavatie",
       "lat": 60.3855904,
       "lng": 25.6912948
-    },
-    {
-      "id": "node/6241413618",
-      "name": "Joonaanmäki P",
-      "lat": 60.3797744,
-      "lng": 25.6922289
     },
     {
       "id": "node/6241413620",
@@ -942,18 +834,6 @@
       "lng": 25.6727796
     },
     {
-      "id": "node/6241413626",
-      "name": "Ruusupuisto P",
-      "lat": 60.3892875,
-      "lng": 25.6690218
-    },
-    {
-      "id": "node/6241413627",
-      "name": "Ruusupuisto E",
-      "lat": 60.3884186,
-      "lng": 25.6675809
-    },
-    {
       "id": "node/6241413628",
       "name": "Lukiokatu E",
       "lat": 60.3899081,
@@ -984,22 +864,10 @@
       "lng": 25.6486473
     },
     {
-      "id": "node/6241413638",
-      "name": "Kiiala P",
-      "lat": 60.4103229,
-      "lng": 25.6317461
-    },
-    {
       "id": "node/6241413639",
       "name": "Karpalopolku",
       "lat": 60.4098025,
       "lng": 25.6530284
-    },
-    {
-      "id": "node/6241413641",
-      "name": "Kiiala E",
-      "lat": 60.4092833,
-      "lng": 25.6322575
     },
     {
       "id": "node/6241413644",
@@ -1018,18 +886,6 @@
       "name": "Katajamäki",
       "lat": 60.3932293,
       "lng": 25.6439502
-    },
-    {
-      "id": "node/6241413653",
-      "name": "Hornhattulantie, F. E. Sillanpään katu I",
-      "lat": 60.3929544,
-      "lng": 25.6262225
-    },
-    {
-      "id": "node/6241413654",
-      "name": "Hornhattulantie, F. E. Sillanpään katu I",
-      "lat": 60.3936975,
-      "lng": 25.6250278
     },
     {
       "id": "node/6241413656",
@@ -1216,12 +1072,6 @@
       "name": "Ruiskumestarinkatu",
       "lat": 60.3899187,
       "lng": 25.6088605
-    },
-    {
-      "id": "node/12421045579",
-      "name": "Sibeliuksenbulevardi 31",
-      "lat": 60.3966767,
-      "lng": 25.6754305
     },
     {
       "id": "node/12422968074",
