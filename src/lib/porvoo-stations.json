@@ -36,24 +36,6 @@
       "lng": 25.664186936363638
     },
     {
-      "id": "node/6241413603",
-      "name": "Aleksanterinkaari",
-      "lat": 60.38729295,
-      "lng": 25.64893065
-    },
-    {
-      "id": "node/439788580",
-      "name": "Aleksanterinkatu 15",
-      "lat": 60.3916128,
-      "lng": 25.66812555
-    },
-    {
-      "id": "node/3578315211",
-      "name": "Eestinmäki",
-      "lat": 60.381595000000004,
-      "lng": 25.6198798
-    },
-    {
       "id": "node/1883027936",
       "name": "Hamari",
       "lat": 60.372144500000005,
@@ -96,12 +78,6 @@
       "lng": 25.6748008
     },
     {
-      "id": "node/6241411312",
-      "name": "Loviisantie pika",
-      "lat": 60.402656050000004,
-      "lng": 25.6877127
-    },
-    {
       "id": "node/6241413601",
       "name": "Maistraatinkatu",
       "lat": 60.3904685,
@@ -126,12 +102,6 @@
       "lng": 25.63875145
     },
     {
-      "id": "node/1883028269",
-      "name": "Näsi",
-      "lat": 60.3852852,
-      "lng": 25.648603299999998
-    },
-    {
       "id": "node/1514425293",
       "name": "Pienteollisuustie",
       "lat": 60.373214950000005,
@@ -148,12 +118,6 @@
       "name": "Ruusupuisto",
       "lat": 60.38885305,
       "lng": 25.66830135
-    },
-    {
-      "id": "node/6241413602",
-      "name": "S-market Näsi",
-      "lat": 60.38762235,
-      "lng": 25.6507525
     },
     {
       "id": "node/438604779",
@@ -180,34 +144,16 @@
       "lng": 25.610235099999997
     },
     {
-      "id": "node/439793422",
-      "name": "Wittenberginkatu",
-      "lat": 60.3941194,
-      "lng": 25.678270249999997
-    },
-    {
       "id": "node/148574640",
       "name": "Katajamäentie P",
       "lat": 60.391501,
       "lng": 25.6393106
     },
     {
-      "id": "node/177369681",
-      "name": "Jääkiekkotie P",
-      "lat": 60.3837733,
-      "lng": 25.6466943
-    },
-    {
       "id": "node/191950192",
       "name": "Lehtimäki",
       "lat": 60.3676768,
       "lng": 25.6175232
-    },
-    {
-      "id": "node/191950194",
-      "name": "Keinupolku P",
-      "lat": 60.3711028,
-      "lng": 25.626436
     },
     {
       "id": "node/411733171",
@@ -232,18 +178,6 @@
       "name": "Vuorenpeikontie",
       "lat": 60.3615064,
       "lng": 25.6233107
-    },
-    {
-      "id": "node/411733185",
-      "name": "Veräjätie E",
-      "lat": 60.3691248,
-      "lng": 25.6295021
-    },
-    {
-      "id": "node/411733189",
-      "name": "Kevätkukantie",
-      "lat": 60.3636229,
-      "lng": 25.6263862
     },
     {
       "id": "node/411733190",
@@ -342,12 +276,6 @@
       "lng": 25.6903388
     },
     {
-      "id": "node/431914382",
-      "name": "Kompassitie",
-      "lat": 60.3915808,
-      "lng": 25.6914425
-    },
-    {
       "id": "node/431955898",
       "name": "Erämiehenkatu",
       "lat": 60.3928499,
@@ -358,12 +286,6 @@
       "name": "Turkkurinkatu",
       "lat": 60.3936449,
       "lng": 25.6812236
-    },
-    {
-      "id": "node/438225767",
-      "name": "Rajapyykintie 22 E",
-      "lat": 60.3615109,
-      "lng": 25.6244998
     },
     {
       "id": "node/438256885",
@@ -384,12 +306,6 @@
       "lng": 25.6355999
     },
     {
-      "id": "node/438483675",
-      "name": "Peipontie",
-      "lat": 60.3760513,
-      "lng": 25.6393121
-    },
-    {
       "id": "node/438486709",
       "name": "Emännäntie",
       "lat": 60.3798976,
@@ -400,12 +316,6 @@
       "name": "Voimatie P",
       "lat": 60.3853277,
       "lng": 25.6394116
-    },
-    {
-      "id": "node/438600111",
-      "name": "Partiomiehentie",
-      "lat": 60.3864995,
-      "lng": 25.6399459
     },
     {
       "id": "node/438604784",
@@ -462,24 +372,6 @@
       "lng": 25.6052002
     },
     {
-      "id": "node/1811481505",
-      "name": "Ratsumestarinkatu, Paloaseman kohta",
-      "lat": 60.3920392,
-      "lng": 25.606816
-    },
-    {
-      "id": "node/1882884072",
-      "name": "Harabackankatu",
-      "lat": 60.3922393,
-      "lng": 25.609283
-    },
-    {
-      "id": "node/1882884075",
-      "name": "Hornhattulantie L",
-      "lat": 60.3906144,
-      "lng": 25.6298511
-    },
-    {
       "id": "node/1882921324",
       "name": "Kuninkaanportti I",
       "lat": 60.3903039,
@@ -502,24 +394,6 @@
       "name": "Stenbockinkatu P",
       "lat": 60.376554,
       "lng": 25.6284711
-    },
-    {
-      "id": "node/1883028055",
-      "name": "Alkrog",
-      "lat": 60.3765138,
-      "lng": 25.6304862
-    },
-    {
-      "id": "node/1883028083",
-      "name": "Peippola",
-      "lat": 60.3788487,
-      "lng": 25.6352719
-    },
-    {
-      "id": "node/1883028222",
-      "name": "Jääkiekkotie E",
-      "lat": 60.3829434,
-      "lng": 25.6438105
     },
     {
       "id": "node/3561650917",
@@ -592,18 +466,6 @@
       "name": "Rajakuja",
       "lat": 60.4019015,
       "lng": 25.709248
-    },
-    {
-      "id": "node/5026415994",
-      "name": "Mäntymäentie",
-      "lat": 60.3671992,
-      "lng": 25.6188548
-    },
-    {
-      "id": "node/5663431727",
-      "name": "Hornhattulantie I",
-      "lat": 60.3901389,
-      "lng": 25.6250042
     },
     {
       "id": "node/6241410353",
@@ -732,12 +594,6 @@
       "lng": 25.6274462
     },
     {
-      "id": "node/6241413594",
-      "name": "Keskusaukio",
-      "lat": 60.3747161,
-      "lng": 25.6296525
-    },
-    {
       "id": "node/6241413596",
       "name": "Viertotien päätepysäkki",
       "lat": 60.3720631,
@@ -750,34 +606,10 @@
       "lng": 25.6267835
     },
     {
-      "id": "node/6241413607",
-      "name": "Tornipolku E",
-      "lat": 60.3727548,
-      "lng": 25.6403336
-    },
-    {
-      "id": "node/6241413608",
-      "name": "Busshållplats 196",
-      "lat": 60.3888493,
-      "lng": 25.6248143
-    },
-    {
       "id": "node/6241413609",
       "name": "Nordbontie",
       "lat": 60.3831568,
       "lng": 25.6226893
-    },
-    {
-      "id": "node/6241413612",
-      "name": "Careeria",
-      "lat": 60.3809029,
-      "lng": 25.6210797
-    },
-    {
-      "id": "node/6241413615",
-      "name": "Kevätkummun ostari P",
-      "lat": 60.3875608,
-      "lng": 25.6941688
     },
     {
       "id": "node/6241413617",
@@ -820,12 +652,6 @@
       "name": "Lukiokatu E",
       "lat": 60.3899081,
       "lng": 25.6661658
-    },
-    {
-      "id": "node/6241413629",
-      "name": "Aleksanterinkatu 9 P",
-      "lat": 60.3910401,
-      "lng": 25.666036
     },
     {
       "id": "node/6241413632",
@@ -876,12 +702,6 @@
       "lng": 25.6153599
     },
     {
-      "id": "node/6241413662",
-      "name": "Kukantie",
-      "lat": 60.411283,
-      "lng": 25.6765075
-    },
-    {
       "id": "node/6241413664",
       "name": "Huhtisen koulu",
       "lat": 60.4096652,
@@ -892,18 +712,6 @@
       "name": "Hirvipolku",
       "lat": 60.4092809,
       "lng": 25.6710559
-    },
-    {
-      "id": "node/6241413668",
-      "name": "Linnunrata",
-      "lat": 60.4089806,
-      "lng": 25.66741
-    },
-    {
-      "id": "node/6241413669",
-      "name": "Huhtisentie 1",
-      "lat": 60.408931,
-      "lng": 25.6599523
     },
     {
       "id": "node/6241413671",
@@ -928,24 +736,6 @@
       "name": "Työpajatie",
       "lat": 60.4037953,
       "lng": 25.6858501
-    },
-    {
-      "id": "node/8504987327",
-      "name": "Sibeliuksenbulevardi 11",
-      "lat": 60.3942199,
-      "lng": 25.6777577
-    },
-    {
-      "id": "node/8504987328",
-      "name": "Sibeliuksenbulevardi 10",
-      "lat": 60.3934568,
-      "lng": 25.6779546
-    },
-    {
-      "id": "node/8506539668",
-      "name": "Kisällintie I",
-      "lat": 60.406088,
-      "lng": 25.6779348
     },
     {
       "id": "node/8507279203",
@@ -978,12 +768,6 @@
       "lng": 25.7081979
     },
     {
-      "id": "node/9967599009",
-      "name": "Piispankatu",
-      "lat": 60.3928467,
-      "lng": 25.6637727
-    },
-    {
       "id": "node/11987648218",
       "name": "Porvoon tuomiokirkko",
       "lat": 60.3980671,
@@ -1008,12 +792,6 @@
       "lng": 25.6061115
     },
     {
-      "id": "node/12420720782",
-      "name": "Ruiskumestarinkatu",
-      "lat": 60.3899187,
-      "lng": 25.6088605
-    },
-    {
       "id": "node/12422968074",
       "name": "Terveyskeskus",
       "lat": 60.3857022,
@@ -1036,6 +814,24 @@
       "name": "Linnankoskenkatu",
       "lat": 60.3896438,
       "lng": 25.672751
+    },
+    {
+      "id": "node/1882884075",
+      "name": "Hornhattulantie",
+      "lat": 60.39037664999999,
+      "lng": 25.62742765
+    },
+    {
+      "id": "node/177369681",
+      "name": "Jääkiekkotie",
+      "lat": 60.38335835,
+      "lng": 25.6452524
+    },
+    {
+      "id": "node/8504987327",
+      "name": "Sibeliuksenbulevardi",
+      "lat": 60.39383835,
+      "lng": 25.67785615
     }
   ],
   "includeDefaultStations": false,
