@@ -291,7 +291,7 @@ export const questionModified = (..._: any[]) => {
 
 export const leafletMapContext = atom<Map | null>(null);
 
-export const defaultUnit = persistentAtom<Units>("defaultUnit", "miles");
+export const defaultUnit = persistentAtom<Units>("defaultUnit-porvoo-v2", "meters");
 export const hiderMode = persistentAtom<
     | false
     | {
@@ -350,7 +350,7 @@ export const customStations = persistentAtom<CustomStation[]>(
     },
 );
 export const mergeDuplicates = persistentAtom<boolean>(
-    "removeDuplicates",
+    "removeDuplicates-porvoo-v2",
     false,
     {
         encode: JSON.stringify,
