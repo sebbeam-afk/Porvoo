@@ -72,12 +72,6 @@
       "lng": 25.623498650000002
     },
     {
-      "id": "node/3613375109",
-      "name": "Lakkapolku",
-      "lat": 60.41449915,
-      "lng": 25.6748008
-    },
-    {
       "id": "node/6241413601",
       "name": "Maistraatinkatu",
       "lat": 60.3904685,
@@ -294,12 +288,6 @@
       "lng": 25.6768785
     },
     {
-      "id": "node/3620589869",
-      "name": "Jakarinkatu",
-      "lat": 60.3985828,
-      "lng": 25.6749822
-    },
-    {
       "id": "node/3620607383",
       "name": "Aurinkolaaksontie",
       "lat": 60.3810162,
@@ -480,12 +468,6 @@
       "lng": 25.6427805
     },
     {
-      "id": "node/6241413636",
-      "name": "Lakkapolku",
-      "lat": 60.4107158,
-      "lng": 25.6486473
-    },
-    {
       "id": "node/6241413639",
       "name": "Karpalopolku",
       "lat": 60.4098025,
@@ -538,12 +520,6 @@
       "name": "Työpajatie",
       "lat": 60.4037953,
       "lng": 25.6858501
-    },
-    {
-      "id": "node/8678821183",
-      "name": "Kuningattarentie",
-      "lat": 60.400803,
-      "lng": 25.6646057
     },
     {
       "id": "node/9370072619",
